@@ -1,0 +1,299 @@
+{
+  "path": "/blog/",
+  "entries": [
+    {
+      "id": "nuviota-4-1",
+      "type": "text",
+      "value": "Blog de nutrición y microbiota intestinal | NUVIOTA",
+      "label": "Blog de nutrición y microbiota intestinal | NUVIOTA"
+    },
+    {
+      "id": "nuviota-4-2",
+      "type": "attribute",
+      "value": "Artículos de nutrición y microbiota intestinal: gastritis, colitis, colon irritable, inflamación, gases y más. Información de NUVIOTA en CDMX.",
+      "label": "nuviota-4-2"
+    },
+    {
+      "id": "nuviota-4-3",
+      "type": "link",
+      "value": "/",
+      "label": "NUVIOTA by enfermeramicrobiota"
+    },
+    {
+      "id": "nuviota-4-4",
+      "type": "image",
+      "value": "/img/logo-nuviota.png",
+      "label": "Logo Nuviota"
+    },
+    {
+      "id": "nuviota-4-5",
+      "type": "link",
+      "value": "/",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-4-6",
+      "type": "link",
+      "value": "/#quienes-somos",
+      "label": "¿Quiénes somos?"
+    },
+    {
+      "id": "nuviota-4-7",
+      "type": "link",
+      "value": "/#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-4-8",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-4-9",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-4-10",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20vi%20su%20blog%20y%20quiero%20agendar%20una%20cita.",
+      "label": "Agendar cita"
+    },
+    {
+      "id": "nuviota-4-11",
+      "type": "link",
+      "value": "/",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-4-12",
+      "type": "link",
+      "value": "/#quienes-somos",
+      "label": "¿Quiénes somos?"
+    },
+    {
+      "id": "nuviota-4-13",
+      "type": "link",
+      "value": "/#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-4-14",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-4-15",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-4-16",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20vi%20su%20blog%20y%20quiero%20agendar%20una%20cita.",
+      "label": "Agendar Cita"
+    },
+    {
+      "id": "nuviota-4-17",
+      "type": "link",
+      "value": "/",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-4-18",
+      "type": "text",
+      "value": "Blog NUVIOTA",
+      "label": "Blog NUVIOTA"
+    },
+    {
+      "id": "nuviota-4-19",
+      "type": "text",
+      "value": "Información clara sobre nutrición, microbiota intestinal y salud digestiva.",
+      "label": "Información clara sobre nutrición, microbiota intestinal y salud diges"
+    },
+    {
+      "id": "nuviota-4-20",
+      "type": "image",
+      "value": "/blog/uploads/20261125-88c39b482ecd.webp",
+      "label": "Manifiesto Nuviota"
+    },
+    {
+      "id": "nuviota-4-21",
+      "type": "text",
+      "value": "25 de noviembre de 2026 · 6 min",
+      "label": "25 de noviembre de 2026 · 6 min"
+    },
+    {
+      "id": "nuviota-4-22",
+      "type": "text",
+      "value": "Manifiesto Nuviota",
+      "label": "Manifiesto Nuviota"
+    },
+    {
+      "id": "nuviota-4-23",
+      "type": "link",
+      "value": "/blog/manifiesto-nuviota",
+      "label": "Manifiesto Nuviota"
+    },
+    {
+      "id": "nuviota-4-24",
+      "type": "text",
+      "value": "¿Tus análisis siempre salen \"normales\" pero aún así te sigues sintiendo mal?, esto es para ti.",
+      "label": "¿Tus análisis siempre salen \"normales\" pero aún así te sigues sintiend"
+    },
+    {
+      "id": "nuviota-4-25",
+      "type": "link",
+      "value": "/blog/manifiesto-nuviota",
+      "label": "Leer artículo →"
+    },
+    {
+      "id": "nuviota-4-26",
+      "type": "image",
+      "value": "/blog/uploads/20261023-c65c41830ed6.webp",
+      "label": "Hashimoto: qué le pasa a tu tiroides y por qué tu intestino importa"
+    },
+    {
+      "id": "nuviota-4-27",
+      "type": "text",
+      "value": "23 de octubre de 2026 · 4 min",
+      "label": "23 de octubre de 2026 · 4 min"
+    },
+    {
+      "id": "nuviota-4-28",
+      "type": "text",
+      "value": "Hashimoto: qué le pasa a tu tiroides y por qué tu intestino importa",
+      "label": "Hashimoto: qué le pasa a tu tiroides y por qué tu intestino importa"
+    },
+    {
+      "id": "nuviota-4-29",
+      "type": "link",
+      "value": "/blog/hashimoto-que-le-pasa-a-tu-tiroides-y-por-que-tu-intestino-importa",
+      "label": "Hashimoto: qué le pasa a tu tiroides y por qué tu intestino importa"
+    },
+    {
+      "id": "nuviota-4-30",
+      "type": "text",
+      "value": "Cansancio que no se quita, frío todo el tiempo, caída de cabello, cambios de peso, niebla mental. Si te suena familiar, quizá has oído hablar de la t…",
+      "label": "Cansancio que no se quita, frío todo el tiempo, caída de cabello, camb"
+    },
+    {
+      "id": "nuviota-4-31",
+      "type": "link",
+      "value": "/blog/hashimoto-que-le-pasa-a-tu-tiroides-y-por-que-tu-intestino-importa",
+      "label": "Leer artículo →"
+    },
+    {
+      "id": "nuviota-4-32",
+      "type": "image",
+      "value": "/blog/uploads/20261023-91bbf8fa39b5.webp",
+      "label": "QUANTOSE RI, un análisis que nos predice tu salud a futuro."
+    },
+    {
+      "id": "nuviota-4-33",
+      "type": "text",
+      "value": "23 de octubre de 2026 · 3 min",
+      "label": "23 de octubre de 2026 · 3 min"
+    },
+    {
+      "id": "nuviota-4-34",
+      "type": "text",
+      "value": "QUANTOSE RI, un análisis que nos predice tu salud a futuro.",
+      "label": "QUANTOSE RI, un análisis que nos predice tu salud a futuro."
+    },
+    {
+      "id": "nuviota-4-35",
+      "type": "link",
+      "value": "/blog/quantose-ri-un-analisis-que-nos-predice-tu-salud-a-futuro",
+      "label": "QUANTOSE RI, un análisis que nos predice tu salud a futuro."
+    },
+    {
+      "id": "nuviota-4-36",
+      "type": "text",
+      "value": "¿Te han dicho que tus análisis salieron \"perfectos\" y aún así te sientes cansada, con antojos constantes o con el intestino inflamado? La respuesta p…",
+      "label": "¿Te han dicho que tus análisis salieron \"perfectos\" y aún así te sient"
+    },
+    {
+      "id": "nuviota-4-37",
+      "type": "link",
+      "value": "/blog/quantose-ri-un-analisis-que-nos-predice-tu-salud-a-futuro",
+      "label": "Leer artículo →"
+    },
+    {
+      "id": "nuviota-4-38",
+      "type": "image",
+      "value": "/blog/uploads/20261023-6195df83f408.webp",
+      "label": "El eje intestino-cerebro: ansiedad, ánimo bajo y salud intestinal"
+    },
+    {
+      "id": "nuviota-4-39",
+      "type": "text",
+      "value": "23 de octubre de 2026 · 5 min",
+      "label": "23 de octubre de 2026 · 5 min"
+    },
+    {
+      "id": "nuviota-4-40",
+      "type": "text",
+      "value": "El eje intestino-cerebro: ansiedad, ánimo bajo y salud intestinal",
+      "label": "El eje intestino-cerebro: ansiedad, ánimo bajo y salud intestinal"
+    },
+    {
+      "id": "nuviota-4-41",
+      "type": "link",
+      "value": "/blog/el-eje-intestino-cerebro-ansiedad-animo-bajo-y-salud-intestinal",
+      "label": "El eje intestino-cerebro: ansiedad, ánimo bajo y salud intestinal"
+    },
+    {
+      "id": "nuviota-4-42",
+      "type": "text",
+      "value": "¿Sabías que el intestino produce los neurotransmisores que necesitamos para sentirnos felices y en calma? Si tienes depresión, ansiedad y/o estrés, e…",
+      "label": "¿Sabías que el intestino produce los neurotransmisores que necesitamos"
+    },
+    {
+      "id": "nuviota-4-43",
+      "type": "link",
+      "value": "/blog/el-eje-intestino-cerebro-ansiedad-animo-bajo-y-salud-intestinal",
+      "label": "Leer artículo →"
+    },
+    {
+      "id": "nuviota-4-44",
+      "type": "link",
+      "value": "/",
+      "label": "NUVIOTA"
+    },
+    {
+      "id": "nuviota-4-45",
+      "type": "image",
+      "value": "/img/logo-nuviota.png",
+      "label": "Logo Nuviota"
+    },
+    {
+      "id": "nuviota-4-46",
+      "type": "text",
+      "value": "by enfermeramicrobiota",
+      "label": "by enfermeramicrobiota"
+    },
+    {
+      "id": "nuviota-4-47",
+      "type": "image",
+      "value": "/img/icono-whatsapp.png",
+      "label": "WhatsApp"
+    },
+    {
+      "id": "nuviota-4-48",
+      "type": "text",
+      "value": "© 2026 NUVIOTA Salud Integral",
+      "label": "© 2026 NUVIOTA Salud Integral"
+    },
+    {
+      "id": "nuviota-4-49",
+      "type": "link",
+      "value": "/#privacidad",
+      "label": "Política de Privacidad"
+    }
+  ]
+}

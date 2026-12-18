@@ -1,0 +1,785 @@
+{
+  "path": "/salud-digestiva/",
+  "entries": [
+    {
+      "id": "nuviota-10-1",
+      "type": "text",
+      "value": "Salud Digestiva: Inflamación, Gases, Gastritis, Colitis y Colon Irritable en CDMX | NUVIOTA",
+      "label": "Salud Digestiva: Inflamación, Gases, Gastritis, Colitis y Colon Irrita"
+    },
+    {
+      "id": "nuviota-10-2",
+      "type": "attribute",
+      "value": "Guía de salud digestiva en CDMX: inflamación, gases, gastritis, colitis, colon irritable, reflujo, diarrea, estreñimiento, permeabilidad intestinal y más. Nutrición con enfoque en microbiota, presencial o virtual.",
+      "label": "nuviota-10-2"
+    },
+    {
+      "id": "nuviota-10-3",
+      "type": "link",
+      "value": "../index.html",
+      "label": "NUVIOTA by enfermeramicrobiota"
+    },
+    {
+      "id": "nuviota-10-4",
+      "type": "image",
+      "value": "/img/external-logo.png",
+      "label": "Logo Nuviota"
+    },
+    {
+      "id": "nuviota-10-5",
+      "type": "link",
+      "value": "../index.html",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-10-6",
+      "type": "link",
+      "value": "../index.html#quienes-somos",
+      "label": "¿Quiénes somos?"
+    },
+    {
+      "id": "nuviota-10-7",
+      "type": "link",
+      "value": "../index.html#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-10-8",
+      "type": "link",
+      "value": "index.html",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-10-9",
+      "type": "link",
+      "value": "../blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-10-10",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agendar cita"
+    },
+    {
+      "id": "nuviota-10-11",
+      "type": "link",
+      "value": "../index.html",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-10-12",
+      "type": "link",
+      "value": "../index.html#quienes-somos",
+      "label": "¿Quiénes somos?"
+    },
+    {
+      "id": "nuviota-10-13",
+      "type": "link",
+      "value": "../index.html#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-10-14",
+      "type": "link",
+      "value": "index.html",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-10-15",
+      "type": "link",
+      "value": "../blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-10-16",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agendar Cita"
+    },
+    {
+      "id": "nuviota-10-17",
+      "type": "link",
+      "value": "../index.html",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-10-18",
+      "type": "text",
+      "value": "Guía de salud digestiva · CDMX",
+      "label": "Guía de salud digestiva · CDMX"
+    },
+    {
+      "id": "nuviota-10-19",
+      "type": "text",
+      "value": "Inflamación, gases, gastritis, colitis y colon irritable: ¿qué le pasa a mi intestino?",
+      "label": "Inflamación, gases, gastritis, colitis y colon irritable: ¿qué le pasa"
+    },
+    {
+      "id": "nuviota-10-20",
+      "type": "text",
+      "value": "Reunimos los síntomas, condiciones, medicamentos y estudios por los que más nos consultan, y qué puede hacer la nutrición con enfoque en microbiota. Es información general: no sustituye una valoración médica.",
+      "label": "Reunimos los síntomas, condiciones, medicamentos y estudios por los qu"
+    },
+    {
+      "id": "nuviota-10-21",
+      "type": "text",
+      "value": "Inflamación abdominal Gastritis Colitis Hipersensibilidad visceral Diarrea y estreñimiento Dolor abdominal y dolor intestinal Alimentos que no te caen bien Permeabilidad intestinal Divertículos y pólipos Fatiga crónica Bajar de peso y antojos Hipertensión Tiroides Medicamentos que mencionan pacientes con gastritis Probióticos Endoscopia y manometría esofágica Colonoscopia y ultrasonido abdominal Análisis de sangre: química sanguínea",
+      "label": "Inflamación abdominal Gastritis Colitis Hipersensibilidad visceral Dia"
+    },
+    {
+      "id": "nuviota-10-22",
+      "type": "link",
+      "value": "#inflamacion-gases",
+      "label": "Inflamación abdominal"
+    },
+    {
+      "id": "nuviota-10-23",
+      "type": "link",
+      "value": "#gastritis-acidez-reflujo",
+      "label": "Gastritis"
+    },
+    {
+      "id": "nuviota-10-24",
+      "type": "link",
+      "value": "#colitis-colon-irritable",
+      "label": "Colitis"
+    },
+    {
+      "id": "nuviota-10-25",
+      "type": "link",
+      "value": "#hipersensibilidad-visceral",
+      "label": "Hipersensibilidad visceral"
+    },
+    {
+      "id": "nuviota-10-26",
+      "type": "link",
+      "value": "#diarrea-estrenimiento",
+      "label": "Diarrea y estreñimiento"
+    },
+    {
+      "id": "nuviota-10-27",
+      "type": "link",
+      "value": "#dolor-abdominal-intestinal",
+      "label": "Dolor abdominal y dolor intestinal"
+    },
+    {
+      "id": "nuviota-10-28",
+      "type": "link",
+      "value": "#alimentos-que-no-te-caen-bien",
+      "label": "Alimentos que no te caen bien"
+    },
+    {
+      "id": "nuviota-10-29",
+      "type": "link",
+      "value": "#permeabilidad-intestinal",
+      "label": "Permeabilidad intestinal"
+    },
+    {
+      "id": "nuviota-10-30",
+      "type": "link",
+      "value": "#diverticulos-polipos",
+      "label": "Divertículos y pólipos"
+    },
+    {
+      "id": "nuviota-10-31",
+      "type": "link",
+      "value": "#fatiga-insomnio-niebla-mental",
+      "label": "Fatiga crónica"
+    },
+    {
+      "id": "nuviota-10-32",
+      "type": "link",
+      "value": "#bajar-de-peso-antojos",
+      "label": "Bajar de peso y antojos"
+    },
+    {
+      "id": "nuviota-10-33",
+      "type": "link",
+      "value": "#hipertension-colesterol-resistencia-insulina",
+      "label": "Hipertensión"
+    },
+    {
+      "id": "nuviota-10-34",
+      "type": "link",
+      "value": "#tiroides-lupus-epilepsia-miomas-ansiedad",
+      "label": "Tiroides"
+    },
+    {
+      "id": "nuviota-10-35",
+      "type": "link",
+      "value": "#medicamentos-digestivos",
+      "label": "Medicamentos que mencionan pacientes con gastritis"
+    },
+    {
+      "id": "nuviota-10-36",
+      "type": "link",
+      "value": "#remedios-naturales-probioticos",
+      "label": "Probióticos"
+    },
+    {
+      "id": "nuviota-10-37",
+      "type": "link",
+      "value": "#endoscopia-manometria",
+      "label": "Endoscopia y manometría esofágica"
+    },
+    {
+      "id": "nuviota-10-38",
+      "type": "link",
+      "value": "#colonoscopia-ultrasonido",
+      "label": "Colonoscopia y ultrasonido abdominal"
+    },
+    {
+      "id": "nuviota-10-39",
+      "type": "link",
+      "value": "#estudios-de-sangre",
+      "label": "Análisis de sangre: química sanguínea"
+    },
+    {
+      "id": "nuviota-10-40",
+      "type": "text",
+      "value": "Síntomas digestivos",
+      "label": "Síntomas digestivos"
+    },
+    {
+      "id": "nuviota-10-41",
+      "type": "text",
+      "value": "Lo que más nos consultan en CDMX: inflamación, gases, gastritis, colitis, colon irritable y más.",
+      "label": "Lo que más nos consultan en CDMX: inflamación, gases, gastritis, colit"
+    },
+    {
+      "id": "nuviota-10-42",
+      "type": "text",
+      "value": "Inflamación abdominal, hinchazón, gases y eructos",
+      "label": "Inflamación abdominal, hinchazón, gases y eructos"
+    },
+    {
+      "id": "nuviota-10-43",
+      "type": "text",
+      "value": "Sentir el estómago inflamado o hinchado después de comer, tener gases atrapados o eructar con frecuencia es muy común. Puede relacionarse con la forma de comer, con intolerancias, con el estrés o con la microbiota intestinal, pero también con otras condiciones. Si la inflamación es constante o los problemas digestivos son severos, conviene una valoración médica. Revisamos tu alimentación, tus horarios y un registro de síntomas para orientarte.",
+      "label": "Sentir el estómago inflamado o hinchado después de comer, tener gases "
+    },
+    {
+      "id": "nuviota-10-44",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-45",
+      "type": "text",
+      "value": "Gastritis, acidez y reflujo",
+      "label": "Gastritis, acidez y reflujo"
+    },
+    {
+      "id": "nuviota-10-46",
+      "type": "text",
+      "value": "El ardor de estómago, la acidez y el reflujo requieren diagnóstico médico. La nutrición acompaña: ajustamos porciones, horarios y alimentos que te caen mal y valoramos si en tu caso hace falta suplementación, siempre en coordinación con tu médico y sin modificar medicamentos por tu cuenta.",
+      "label": "El ardor de estómago, la acidez y el reflujo requieren diagnóstico méd"
+    },
+    {
+      "id": "nuviota-10-47",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-48",
+      "type": "text",
+      "value": "Colitis, colon irritable y síndrome de intestino irritable",
+      "label": "Colitis, colon irritable y síndrome de intestino irritable"
+    },
+    {
+      "id": "nuviota-10-49",
+      "type": "text",
+      "value": "En México muchas personas llaman “colitis” a las molestias digestivas con dolor, gases y cambios al evacuar; esto suele corresponder al síndrome de intestino irritable (colon irritable), pero la colitis también puede ser una enfermedad inflamatoria o una infección, por eso necesita valoración médica. Desde la nutrición te ayudamos a identificar qué alimentos y hábitos influyen en tus síntomas.",
+      "label": "En México muchas personas llaman “colitis” a las molestias digestivas "
+    },
+    {
+      "id": "nuviota-10-50",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-51",
+      "type": "text",
+      "value": "Hipersensibilidad visceral",
+      "label": "Hipersensibilidad visceral"
+    },
+    {
+      "id": "nuviota-10-52",
+      "type": "text",
+      "value": "Es cuando el intestino percibe con más intensidad estímulos normales —gas, movimiento, comida— y duele o molesta más de lo esperado. Se describe con frecuencia en el síndrome de intestino irritable. El diagnóstico es médico; desde la nutrición trabajamos desencadenantes, hábitos, estrés y tolerancia a ciertos alimentos.",
+      "label": "Es cuando el intestino percibe con más intensidad estímulos normales —"
+    },
+    {
+      "id": "nuviota-10-53",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-54",
+      "type": "text",
+      "value": "Diarrea y estreñimiento",
+      "label": "Diarrea y estreñimiento"
+    },
+    {
+      "id": "nuviota-10-55",
+      "type": "text",
+      "value": "Ir al baño con demasiada frecuencia o con dificultad se puede relacionar con fibra, hidratación, hábitos, intolerancias y microbiota. Te orientamos con cambios graduales de alimentación. Si hay sangre, fiebre, pérdida de peso sin explicación o los síntomas no mejoran, acude con un médico.",
+      "label": "Ir al baño con demasiada frecuencia o con dificultad se puede relacion"
+    },
+    {
+      "id": "nuviota-10-56",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-57",
+      "type": "text",
+      "value": "Dolor abdominal y dolor intestinal",
+      "label": "Dolor abdominal y dolor intestinal"
+    },
+    {
+      "id": "nuviota-10-58",
+      "type": "text",
+      "value": "El dolor abdominal o intestinal tiene muchísimas causas, desde digestivas funcionales hasta condiciones que requieren atención médica. Si es intenso, progresivo, nocturno o aparece con vómito, fiebre o sangrado, acude a valoración médica antes de cualquier cambio de dieta.",
+      "label": "El dolor abdominal o intestinal tiene muchísimas causas, desde digesti"
+    },
+    {
+      "id": "nuviota-10-59",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-60",
+      "type": "text",
+      "value": "Alimentos que no te caen bien",
+      "label": "Alimentos que no te caen bien"
+    },
+    {
+      "id": "nuviota-10-61",
+      "type": "text",
+      "value": "Cuando ciertos alimentos te caen mal puede tratarse de una intolerancia, una sensibilidad, una alergia u otra causa; la alergia requiere valoración médica. Llevamos un registro de alimentos y síntomas y, si hace falta, una eliminación guiada con reintroducción, para que no te restrinjas más de lo necesario.",
+      "label": "Cuando ciertos alimentos te caen mal puede tratarse de una intoleranci"
+    },
+    {
+      "id": "nuviota-10-62",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-63",
+      "type": "text",
+      "value": "Permeabilidad intestinal (intestino permeable)",
+      "label": "Permeabilidad intestinal (intestino permeable)"
+    },
+    {
+      "id": "nuviota-10-64",
+      "type": "text",
+      "value": "La permeabilidad intestinal, popularmente llamada “intestino permeable”, es un tema que se investiga y que por sí solo no es un diagnóstico establecido. Si te preocupa, evaluamos tus síntomas, tu alimentación y tus antecedentes para decidir qué estudios o hábitos tienen sentido para ti.",
+      "label": "La permeabilidad intestinal, popularmente llamada “intestino permeable"
+    },
+    {
+      "id": "nuviota-10-65",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-66",
+      "type": "text",
+      "value": "Divertículos y pólipos",
+      "label": "Divertículos y pólipos"
+    },
+    {
+      "id": "nuviota-10-67",
+      "type": "text",
+      "value": "Los divertículos y los pólipos son hallazgos que se detectan con estudios médicos, como la colonoscopia, y su manejo corresponde a tu médico o gastroenterólogo. La nutrición puede acompañarte con hábitos de alimentación y fibra según tu caso y las indicaciones médicas que ya tengas.",
+      "label": "Los divertículos y los pólipos son hallazgos que se detectan con estud"
+    },
+    {
+      "id": "nuviota-10-68",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-69",
+      "type": "text",
+      "value": "Cuando hay otros síntomas o condiciones",
+      "label": "Cuando hay otros síntomas o condiciones"
+    },
+    {
+      "id": "nuviota-10-70",
+      "type": "text",
+      "value": "La salud digestiva se cruza con tu energía, tu peso y otras condiciones. Trabajamos junto con tu médico.",
+      "label": "La salud digestiva se cruza con tu energía, tu peso y otras condicione"
+    },
+    {
+      "id": "nuviota-10-71",
+      "type": "text",
+      "value": "Fatiga crónica, insomnio, niebla mental y estrés",
+      "label": "Fatiga crónica, insomnio, niebla mental y estrés"
+    },
+    {
+      "id": "nuviota-10-72",
+      "type": "text",
+      "value": "Cansancio constante, mal dormir, falta de concentración (“niebla mental”), estrés físico prolongado o cambios en piel, cabello y uñas pueden tener muchas causas: sueño, estrés, anemia, tiroides, alimentación y otras. Se estudia la relación entre intestino y bienestar general, pero no se puede asegurar que la microbiota sea la causa en tu caso. Por eso revisamos tu historia completa y tus estudios.",
+      "label": "Cansancio constante, mal dormir, falta de concentración (“niebla menta"
+    },
+    {
+      "id": "nuviota-10-73",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-74",
+      "type": "text",
+      "value": "Bajar de peso y antojos",
+      "label": "Bajar de peso y antojos"
+    },
+    {
+      "id": "nuviota-10-75",
+      "type": "text",
+      "value": "Si quieres bajar de peso o controlar los antojos, trabajamos en un plan de alimentación realista, con hábitos sostenibles y sin dietas extremas. Los resultados dependen de cada persona y se ajustan en el seguimiento.",
+      "label": "Si quieres bajar de peso o controlar los antojos, trabajamos en un pla"
+    },
+    {
+      "id": "nuviota-10-76",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-77",
+      "type": "text",
+      "value": "Hipertensión, colesterol, triglicéridos y resistencia a la insulina",
+      "label": "Hipertensión, colesterol, triglicéridos y resistencia a la insulina"
+    },
+    {
+      "id": "nuviota-10-78",
+      "type": "text",
+      "value": "La nutrición funcional es una parte importante del cuidado de la presión, los lípidos y la glucosa, y cuando además hay molestias digestivas conviene un plan que contemple todo. Revisamos tus estudios y medicamentos para armar una propuesta de nutrición funcional compatible, y valoramos si hace falta suplementación; el tratamiento lo indica tu médico y no sustituimos ni suspendemos nada.",
+      "label": "La nutrición funcional es una parte importante del cuidado de la presi"
+    },
+    {
+      "id": "nuviota-10-79",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-80",
+      "type": "text",
+      "value": "Tiroides, lupus y nefritis lúpica, epilepsia, miomas y ansiedad",
+      "label": "Tiroides, lupus y nefritis lúpica, epilepsia, miomas y ansiedad"
+    },
+    {
+      "id": "nuviota-10-81",
+      "type": "text",
+      "value": "Si vives con alguna de estas condiciones y además tienes síntomas digestivos, la nutrición te acompaña con restricciones, tolerancias y hábitos, en coordinación con tu equipo médico. No prometemos tratar ni modificar la enfermedad de base, y no debes suspender tu tratamiento por tu cuenta.",
+      "label": "Si vives con alguna de estas condiciones y además tienes síntomas dige"
+    },
+    {
+      "id": "nuviota-10-82",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-83",
+      "type": "text",
+      "value": "Si ya tomas medicamentos o remedios",
+      "label": "Si ya tomas medicamentos o remedios"
+    },
+    {
+      "id": "nuviota-10-84",
+      "type": "text",
+      "value": "Muchas personas llegan a consulta con tratamientos ya indicados. Los tomamos en cuenta.",
+      "label": "Muchas personas llegan a consulta con tratamientos ya indicados. Los t"
+    },
+    {
+      "id": "nuviota-10-85",
+      "type": "text",
+      "value": "Medicamentos que mencionan pacientes con gastritis, colitis y colon irritable",
+      "label": "Medicamentos que mencionan pacientes con gastritis, colitis y colon ir"
+    },
+    {
+      "id": "nuviota-10-86",
+      "type": "text",
+      "value": "Es común llegar con tratamientos indicados por un médico, por ejemplo omeprazol, pantoprazol, famotidina, bromuro de pinaverio, trimebutina (Libertrim), simeticona o dimeticona (Espaven), mesalazina, metoclopramida, magaldrato, hidróxido de aluminio, clonixinato de lisina, Sinuberase o Enterokan. En NUVIOTA no recetamos, recomendamos ni retiramos medicamentos: los consideramos al armar tu plan de alimentación y siempre se consultan con quien te los indicó.",
+      "label": "Es común llegar con tratamientos indicados por un médico, por ejemplo "
+    },
+    {
+      "id": "nuviota-10-87",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-88",
+      "type": "text",
+      "value": "Probióticos, vitamina D y remedios naturales",
+      "label": "Probióticos, vitamina D y remedios naturales"
+    },
+    {
+      "id": "nuviota-10-89",
+      "type": "text",
+      "value": "Probióticos, vitamina D, jengibre, cúrcuma, hoja de guayaba, plantago o tratamientos homeopáticos son opciones que muchas personas ya probaron. La evidencia es variable según el caso y algunos productos pueden interactuar con medicamentos, por eso conviene revisarlos en consulta y con tu médico en lugar de combinarlos por tu cuenta.",
+      "label": "Probióticos, vitamina D, jengibre, cúrcuma, hoja de guayaba, plantago "
+    },
+    {
+      "id": "nuviota-10-90",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-91",
+      "type": "text",
+      "value": "Estudios médicos que conviene llevar",
+      "label": "Estudios médicos que conviene llevar"
+    },
+    {
+      "id": "nuviota-10-92",
+      "type": "text",
+      "value": "Si ya te hicieron estudios, tráelos: nos ayudan a construir un plan más seguro y específico.",
+      "label": "Si ya te hicieron estudios, tráelos: nos ayudan a construir un plan má"
+    },
+    {
+      "id": "nuviota-10-93",
+      "type": "text",
+      "value": "Endoscopia y manometría esofágica",
+      "label": "Endoscopia y manometría esofágica"
+    },
+    {
+      "id": "nuviota-10-94",
+      "type": "text",
+      "value": "Se usan para estudiar esófago, estómago y duodeno en casos de gastritis, reflujo o dificultad para tragar. Los indica e interpreta tu médico; en consulta revisamos tus resultados para ajustar tu alimentación, y si te hicieron una erradicación de H. pylori también lo tomamos en cuenta.",
+      "label": "Se usan para estudiar esófago, estómago y duodeno en casos de gastriti"
+    },
+    {
+      "id": "nuviota-10-95",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-96",
+      "type": "text",
+      "value": "Colonoscopia y ultrasonido abdominal",
+      "label": "Colonoscopia y ultrasonido abdominal"
+    },
+    {
+      "id": "nuviota-10-97",
+      "type": "text",
+      "value": "La colonoscopia evalúa el colon (por ejemplo colitis, pólipos o divertículos) y el ultrasonido abdominal revisa órganos como hígado, vesícula y riñones. Ambos los indica tu médico; con tus resultados podemos orientar mejor tu alimentación.",
+      "label": "La colonoscopia evalúa el colon (por ejemplo colitis, pólipos o divert"
+    },
+    {
+      "id": "nuviota-10-98",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-99",
+      "type": "text",
+      "value": "Análisis de sangre: química sanguínea, biometría hemática, tiroides y vitamina D",
+      "label": "Análisis de sangre: química sanguínea, biometría hemática, tiroides y "
+    },
+    {
+      "id": "nuviota-10-100",
+      "type": "text",
+      "value": "Una química sanguínea (por ejemplo de 36 elementos), una biometría hemática y estudios de tiroides o vitamina D ayudan a ver el panorama general. Los interpreta tu médico; nosotros los usamos como contexto para tu plan nutricional.",
+      "label": "Una química sanguínea (por ejemplo de 36 elementos), una biometría hem"
+    },
+    {
+      "id": "nuviota-10-101",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda una valoración nutricional →"
+    },
+    {
+      "id": "nuviota-10-102",
+      "type": "text",
+      "value": "Señales de alarma: acude primero con un médico",
+      "label": "Señales de alarma: acude primero con un médico"
+    },
+    {
+      "id": "nuviota-10-103",
+      "type": "text",
+      "value": "Sangre o heces negras, pérdida de peso sin explicación, fiebre, dolor abdominal intenso o que va en aumento, vómitos persistentes, deshidratación, anemia, síntomas que te despiertan por la noche, embarazo, o si los síntomas persisten. En estos casos la prioridad es el diagnóstico médico; la nutrición complementa, no sustituye. Nunca suspendas ni cambies un medicamento sin consultar a tu médico.",
+      "label": "Sangre o heces negras, pérdida de peso sin explicación, fiebre, dolor "
+    },
+    {
+      "id": "nuviota-10-104",
+      "type": "text",
+      "value": "Preguntas frecuentes sobre microbiota y salud digestiva",
+      "label": "Preguntas frecuentes sobre microbiota y salud digestiva"
+    },
+    {
+      "id": "nuviota-10-105",
+      "type": "text",
+      "value": "La microbiota intestinal es el conjunto de microorganismos que viven en el intestino. Participa en la digestión, en la fermentación de la fibra y en la comunicación con el sistema inmune. Se investiga su relación con la salud digestiva, aunque aún no se puede concluir que sea la causa de una enfermedad en una persona en particular.",
+      "label": "La microbiota intestinal es el conjunto de microorganismos que viven e"
+    },
+    {
+      "id": "nuviota-10-106",
+      "type": "text",
+      "value": "“Disbiosis” describe un desequilibrio de la microbiota. Sus síntomas posibles (inflamación, gases, diarrea o estreñimiento, dolor abdominal) son inespecíficos y también aparecen en otras condiciones, por eso no conviene autodiagnosticarse. Una valoración profesional ayuda a distinguir las causas.",
+      "label": "“Disbiosis” describe un desequilibrio de la microbiota. Sus síntomas p"
+    },
+    {
+      "id": "nuviota-10-107",
+      "type": "text",
+      "value": "No necesariamente. En el lenguaje cotidiano en México “colitis” suele usarse para molestias como dolor, gases y cambios al evacuar, que muchas veces corresponden al síndrome de intestino irritable (colon irritable). La colitis también puede ser una enfermedad inflamatoria o una infección y requiere diagnóstico médico.",
+      "label": "No necesariamente. En el lenguaje cotidiano en México “colitis” suele "
+    },
+    {
+      "id": "nuviota-10-108",
+      "type": "text",
+      "value": "Depende de cada persona. En general se recomienda comer en porciones moderadas, evitar acostarse justo después de comer e identificar los alimentos que te desencadenan síntomas. Un nutriólogo puede personalizarlo y trabajar junto con tu médico; no cambies ni suspendas medicamentos sin indicación médica.",
+      "label": "Depende de cada persona. En general se recomienda comer en porciones m"
+    },
+    {
+      "id": "nuviota-10-109",
+      "type": "text",
+      "value": "Se complementan. El gastroenterólogo diagnostica y descarta otras enfermedades; el nutriólogo te acompaña con la alimentación y los hábitos. Si tienes sangre en heces, pérdida de peso sin explicación, fiebre o dolor intenso, acude primero con un médico.",
+      "label": "Se complementan. El gastroenterólogo diagnostica y descarta otras enfe"
+    },
+    {
+      "id": "nuviota-10-110",
+      "type": "text",
+      "value": "Sí. Lleva la lista de lo que tomas, incluidos suplementos y remedios naturales. No recetamos ni retiramos medicamentos: los consideramos para tu plan de alimentación y cualquier cambio se habla con el médico que te los indicó.",
+      "label": "Sí. Lleva la lista de lo que tomas, incluidos suplementos y remedios n"
+    },
+    {
+      "id": "nuviota-10-111",
+      "type": "text",
+      "value": "Si los tienes, lleva endoscopia, colonoscopia, ultrasonido abdominal y análisis de sangre recientes (química sanguínea, biometría hemática, tiroides, vitamina D). No es obligatorio para agendar; sirven para dar contexto a tu plan.",
+      "label": "Si los tienes, lleva endoscopia, colonoscopia, ultrasonido abdominal y"
+    },
+    {
+      "id": "nuviota-10-112",
+      "type": "text",
+      "value": "La alimentación es parte del cuidado de estas condiciones, pero el tratamiento lo indica tu médico. Te acompañamos con un plan compatible con tus estudios y medicamentos, sin sustituir ni suspender tu tratamiento.",
+      "label": "La alimentación es parte del cuidado de estas condiciones, pero el tra"
+    },
+    {
+      "id": "nuviota-10-113",
+      "type": "text",
+      "value": "Si presentas sangre o heces negras, pérdida de peso involuntaria, fiebre, dolor intenso o progresivo, vómitos persistentes, deshidratación, anemia o síntomas que te despiertan por la noche, busca atención médica. Lo mismo si estás embarazada, tienes el sistema inmune comprometido o los síntomas no mejoran.",
+      "label": "Si presentas sangre o heces negras, pérdida de peso involuntaria, fieb"
+    },
+    {
+      "id": "nuviota-10-114",
+      "type": "text",
+      "value": "Atendemos de forma presencial en Hipódromo Condesa (Tlaxcala 177, consultorio 406, Cuauhtémoc) y en Clavería, Azcapotzalco (Av. Cuitláhuac 2936). También ofrecemos consulta por videollamada para personas de otras zonas de la Ciudad de México, el Estado de México y el resto del país.",
+      "label": "Atendemos de forma presencial en Hipódromo Condesa (Tlaxcala 177, cons"
+    },
+    {
+      "id": "nuviota-10-115",
+      "type": "text",
+      "value": "No. Una prueba de microbiota es un reporte informativo que debe interpretarse junto con tus síntomas, tu historia clínica y tu alimentación, y no sustituye el diagnóstico médico. En consulta te explicamos qué puede y qué no puede aportar en tu caso.",
+      "label": "No. Una prueba de microbiota es un reporte informativo que debe interp"
+    },
+    {
+      "id": "nuviota-10-116",
+      "type": "text",
+      "value": "Sí, con un plan de alimentación individualizado y seguimiento. No prometemos resultados específicos porque la respuesta es distinta en cada persona; el objetivo es construir hábitos que puedas sostener.",
+      "label": "Sí, con un plan de alimentación individualizado y seguimiento. No prom"
+    },
+    {
+      "id": "nuviota-10-117",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Agenda tu valoración nutricional"
+    },
+    {
+      "id": "nuviota-10-118",
+      "type": "text",
+      "value": "Consulta presencial en Hipódromo Condesa y Clavería (Azcapotzalco) o por videollamada. Esta información es general y no sustituye la valoración de tu médico.",
+      "label": "Consulta presencial en Hipódromo Condesa y Clavería (Azcapotzalco) o p"
+    },
+    {
+      "id": "nuviota-10-119",
+      "type": "link",
+      "value": "../index.html#sedes",
+      "label": "Hipódromo Condesa y Clavería (Azcapotzalco)"
+    },
+    {
+      "id": "nuviota-10-120",
+      "type": "link",
+      "value": "../index.html",
+      "label": "NUVIOTA"
+    },
+    {
+      "id": "nuviota-10-121",
+      "type": "image",
+      "value": "/img/external-logo.png",
+      "label": "Logo Nuviota"
+    },
+    {
+      "id": "nuviota-10-122",
+      "type": "text",
+      "value": "by enfermeramicrobiota",
+      "label": "by enfermeramicrobiota"
+    },
+    {
+      "id": "nuviota-10-123",
+      "type": "image",
+      "value": "data:image/png;base64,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",
+      "label": "WhatsApp"
+    },
+    {
+      "id": "nuviota-10-124",
+      "type": "text",
+      "value": "© 2026 NUVIOTA Salud Integral",
+      "label": "© 2026 NUVIOTA Salud Integral"
+    },
+    {
+      "id": "nuviota-10-125",
+      "type": "link",
+      "value": "../index.html#privacidad",
+      "label": "Política de Privacidad"
+    },
+    {
+      "id": "nuviota-10-126",
+      "type": "text",
+      "value": "×",
+      "label": "×"
+    },
+    {
+      "id": "nuviota-10-127",
+      "type": "text",
+      "value": "Agenda tu cita",
+      "label": "Agenda tu cita"
+    },
+    {
+      "id": "nuviota-10-128",
+      "type": "text",
+      "value": "Completa tus datos y te llevaremos a WhatsApp para atenderte.",
+      "label": "Completa tus datos y te llevaremos a WhatsApp para atenderte."
+    },
+    {
+      "id": "nuviota-10-129",
+      "type": "text",
+      "value": "Continuar por WhatsApp",
+      "label": "Continuar por WhatsApp"
+    },
+    {
+      "id": "nuviota-10-130",
+      "type": "image",
+      "value": "data:image/png;base64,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",
+      "label": "WhatsApp"
+    }
+  ]
+}

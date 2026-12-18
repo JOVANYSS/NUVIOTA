@@ -1,0 +1,341 @@
+{
+  "path": "/blog/manifiesto-nuviota/",
+  "entries": [
+    {
+      "id": "nuviota-5-1",
+      "type": "text",
+      "value": "Manifiesto Nuviota | NUVIOTA",
+      "label": "Manifiesto Nuviota | NUVIOTA"
+    },
+    {
+      "id": "nuviota-5-2",
+      "type": "attribute",
+      "value": "¿Tus análisis siempre salen \"normales\" pero aún así te sigues sintiendo mal?, esto es para ti.",
+      "label": "nuviota-5-2"
+    },
+    {
+      "id": "nuviota-5-3",
+      "type": "link",
+      "value": "/",
+      "label": "NUVIOTA by enfermeramicrobiota"
+    },
+    {
+      "id": "nuviota-5-4",
+      "type": "image",
+      "value": "/img/logo-nuviota.png",
+      "label": "Logo Nuviota"
+    },
+    {
+      "id": "nuviota-5-5",
+      "type": "link",
+      "value": "/",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-5-6",
+      "type": "link",
+      "value": "/#quienes-somos",
+      "label": "¿Quiénes somos?"
+    },
+    {
+      "id": "nuviota-5-7",
+      "type": "link",
+      "value": "/#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-5-8",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-5-9",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-5-10",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20vi%20su%20blog%20y%20quiero%20agendar%20una%20cita.",
+      "label": "Agendar cita"
+    },
+    {
+      "id": "nuviota-5-11",
+      "type": "link",
+      "value": "/",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-5-12",
+      "type": "link",
+      "value": "/#quienes-somos",
+      "label": "¿Quiénes somos?"
+    },
+    {
+      "id": "nuviota-5-13",
+      "type": "link",
+      "value": "/#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-5-14",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-5-15",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-5-16",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20vi%20su%20blog%20y%20quiero%20agendar%20una%20cita.",
+      "label": "Agendar Cita"
+    },
+    {
+      "id": "nuviota-5-17",
+      "type": "link",
+      "value": "/",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-5-18",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-5-19",
+      "type": "text",
+      "value": "25 de noviembre de 2026 · 6 min de lectura",
+      "label": "25 de noviembre de 2026 · 6 min de lectura"
+    },
+    {
+      "id": "nuviota-5-20",
+      "type": "text",
+      "value": "Manifiesto Nuviota",
+      "label": "Manifiesto Nuviota"
+    },
+    {
+      "id": "nuviota-5-21",
+      "type": "image",
+      "value": "/blog/uploads/20261125-88c39b482ecd.webp",
+      "label": "Manifiesto Nuviota"
+    },
+    {
+      "id": "nuviota-5-22",
+      "type": "text",
+      "value": "¿Por qué medir tu salud en tus células y no sólo en tus síntomas?",
+      "label": "¿Por qué medir tu salud en tus células y no sólo en tus síntomas?"
+    },
+    {
+      "id": "nuviota-5-23",
+      "type": "text",
+      "value": "Miles de personas salen de su chequeo médico con la misma frase: “todos tus análisis están normales”. Pero se siguen sintiendo igual de cansadas, siguen sin dormir bien, su digestión sigue deficiente y sin poder concentrarse. Esta contradicción, números “perfectos” y un cuerpo que no funciona. Es una consecuencia de cómo y donde el organismo decide cómo medir su equilibrio. Los análisis de sangre no están mintiendo, pero tampoco le están contando toda la verdad.",
+      "label": "Miles de personas salen de su chequeo médico con la misma frase: “todo"
+    },
+    {
+      "id": "nuviota-5-24",
+      "type": "text",
+      "value": "La ilusión de “todo normal”",
+      "label": "La ilusión de “todo normal”"
+    },
+    {
+      "id": "nuviota-5-25",
+      "type": "text",
+      "value": "El cuerpo humano protege la sangre por encima de casi cualquier otra cosa, porque la sangre es el sistema de comunicación entre el corazón, el cerebro y cada órgano vital. Una variación mínima en ella puede ser catastrófica en cuestión de minutos. Por eso el organismo ha desarrollado mecanismos hormonales extraordinariamente precisos cuya misión es mantener la sangre estable.",
+      "label": "El cuerpo humano protege la sangre por encima de casi cualquier otra c"
+    },
+    {
+      "id": "nuviota-5-26",
+      "type": "text",
+      "value": "El problema es precisamente ese. Cuando un mineral escasea, el organismo prioriza mantener estable su concentración en sangre y puede recurrir a sus reservas en hueso, músculo y otros tejidos. La sangre queda protegida; el costo recae en otros compartimentos.",
+      "label": "El problema es precisamente ese. Cuando un mineral escasea, el organis"
+    },
+    {
+      "id": "nuviota-5-27",
+      "type": "text",
+      "value": "La analogía de la cartera y la cuenta de ahorros",
+      "label": "La analogía de la cartera y la cuenta de ahorros"
+    },
+    {
+      "id": "nuviota-5-28",
+      "type": "text",
+      "value": "Imagine que su sangre es el dinero en efectivo que lleva en la cartera, y que sus células son su cuenta de ahorros. Si necesita pagar algo hoy y no tiene suficiente efectivo, usted no deja la cartera vacía frente a los demás: retira dinero de sus ahorros para que la cartera siga luciendo bien. Puede hacerlo una vez, dos veces, muchas veces, y desde fuera, su cartera siempre parece sana.",
+      "label": "Imagine que su sangre es el dinero en efectivo que lleva en la cartera"
+    },
+    {
+      "id": "nuviota-5-29",
+      "type": "text",
+      "value": "Pero cada retiro vacía un poco más la cuenta de ahorros. Y llega un punto en que, aunque la cartera siga llena, la persona ya no tiene con qué sostener su vida diaria: no puede invertir, no puede construir, no puede crecer. La literatura científica describe algo muy parecido con el magnesio: más del 99% se encuentra fuera de la sangre, por lo que su valor sérico puede parecer normal aun cuando las reservas disminuyan. El análisis de sangre (la cartera) puede seguir luciendo bien mientras la cuenta de ahorros celular se va agotando en silencio.",
+      "label": "Pero cada retiro vacía un poco más la cuenta de ahorros. Y llega un pu"
+    },
+    {
+      "id": "nuviota-5-30",
+      "type": "text",
+      "value": "Por eso, mirar más allá de la sangre puede aportar información adicional sobre el estado nutricional de una persona. Herramientas complementarias, como el análisis de minerales en cabello, pueden ofrecer una orientación sobre los últimos meses; las interpretamos con prudencia, como una pista que guía la conversación clínica y no como un diagnóstico en sí misma.",
+      "label": "Por eso, mirar más allá de la sangre puede aportar información adicion"
+    },
+    {
+      "id": "nuviota-5-31",
+      "type": "text",
+      "value": "Por qué faltan minerales y sobra cansancio",
+      "label": "Por qué faltan minerales y sobra cansancio"
+    },
+    {
+      "id": "nuviota-5-32",
+      "type": "text",
+      "value": "Si la sangre es el centro de distribución, la célula es la fábrica donde ocurre todo el trabajo real del cuerpo. Los minerales son un detalle importante, son piezas fundamentales para que los motores sigan encendidos.",
+      "label": "Si la sangre es el centro de distribución, la célula es la fábrica don"
+    },
+    {
+      "id": "nuviota-5-33",
+      "type": "text",
+      "value": "El motor de la energía: la mitocondria",
+      "label": "El motor de la energía: la mitocondria"
+    },
+    {
+      "id": "nuviota-5-34",
+      "type": "text",
+      "value": "Dentro de cada célula existen miles de mitocondrias, diminutas centrales eléctricas encargadas de convertir los alimentos en energía utilizable. Ese proceso depende de minerales específicos que actúan como llaves de encendido; el magnesio, por ejemplo, se une al ATP y es cofactor de cientos de enzimas.  Cuando escasean, la maquinaria no se detiene de golpe, pero puede funcionar cada vez más lento, como un motor que recibe combustible de mala calidad.",
+      "label": "Dentro de cada célula existen miles de mitocondrias, diminutas central"
+    },
+    {
+      "id": "nuviota-5-35",
+      "type": "text",
+      "value": "Ese deterioro puede pasar inadvertido en un análisis de sangre convencional, y aparecer en la vida real: cansancio que no se explica, falta de resistencia, niebla mental, la sensación de estar viviendo con la batería siempre al treinta por ciento.",
+      "label": "Ese deterioro puede pasar inadvertido en un análisis de sangre convenc"
+    },
+    {
+      "id": "nuviota-5-36",
+      "type": "text",
+      "value": "El motor de la digestión: las enzimas",
+      "label": "El motor de la digestión: las enzimas"
+    },
+    {
+      "id": "nuviota-5-37",
+      "type": "text",
+      "value": "El segundo motor es igual de silencioso. La digestión y el metabolismo dependen de cientos de enzimas que requieren minerales; el zinc, por ejemplo, es necesario para la actividad catalítica de cientos de ellas. Cuando las reservas celulares de estos minerales bajan, es razonable pensar que esa maquinaria enzimática puede enlentecerse, con repercusiones en la digestión y en el equilibrio intestinal. Es una hipótesis funcional que guía nuestra evaluación, no una relación causal establecida para cada paciente.",
+      "label": "El segundo motor es igual de silencioso. La digestión y el metabolismo"
+    },
+    {
+      "id": "nuviota-5-38",
+      "type": "text",
+      "value": "De nuevo, el valor en sangre puede no advertirlo: el zinc plasmático, por ejemplo, varía con infecciones, estrés o incluso tras una comida, lo que dificulta interpretarlo como reflejo de las reservas. Pero el cuerpo sí lo vive, todos los días.",
+      "label": "De nuevo, el valor en sangre puede no advertirlo: el zinc plasmático, "
+    },
+    {
+      "id": "nuviota-5-39",
+      "type": "text",
+      "value": "El enfoque de Nuviota",
+      "label": "El enfoque de Nuviota"
+    },
+    {
+      "id": "nuviota-5-40",
+      "type": "text",
+      "value": "En NUVIOTA partimos de una premisa simple pero poco practicada: los síntomas no son ruido, son información. Cuando una persona se siente agotada, hinchada, con la mente nublada o el intestino irregular, y sus análisis de sangre \"salen bien\", la pregunta correcta no es si está enferma. La pregunta correcta es si existe información adicional que valga la pena buscar.",
+      "label": "En NUVIOTA partimos de una premisa simple pero poco practicada: los sí"
+    },
+    {
+      "id": "nuviota-5-41",
+      "type": "text",
+      "value": "Nuestro enfoque no reemplaza el análisis de sangre: lo completa. Sumamos una mirada al estado nutricional y a las reservas del organismo, la cuenta de ahorros, no solo la cartera, para entender qué puede necesitar el cuerpo y actuar de forma preventiva, siempre de la mano de la valoración médica.",
+      "label": "Nuestro enfoque no reemplaza el análisis de sangre: lo completa. Sumam"
+    },
+    {
+      "id": "nuviota-5-42",
+      "type": "text",
+      "value": "No se trata de tratar un número. Se trata de restaurar la capacidad del cuerpo para sostenerse a sí mismo.",
+      "label": "No se trata de tratar un número. Se trata de restaurar la capacidad de"
+    },
+    {
+      "id": "nuviota-5-43",
+      "type": "text",
+      "value": "Medir solo en la sangre ofrece una fotografía importante, pero parcial. Complementarla con otras herramientas nos acerca a las causas, no únicamente a los síntomas.",
+      "label": "Medir solo en la sangre ofrece una fotografía importante, pero parcial"
+    },
+    {
+      "id": "nuviota-5-44",
+      "type": "text",
+      "value": "Referencias",
+      "label": "Referencias"
+    },
+    {
+      "id": "nuviota-5-45",
+      "type": "text",
+      "value": "[1]  Revisión sobre la evaluación del estado de magnesio y la revisión del valor de referencia del magnesio sérico. PubMed Central, PMC5812344 (PMID 28806179). https://pmc.ncbi.nlm.nih.gov/articles/PMC5812344 [2]  Chronic magnesium deficiency and human disease; time for reappraisal? PubMed, PMID 29036357. https://pubmed.ncbi.nlm.nih.gov/29036357/ [3]  Overview of Disorders of Magnesium Concentration. Manual MSD, versión profesional (revisión jun. 2025). https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/overview-of-disorders-of-magnesium-concentration [4]  Revisión sobre fisiología, diagnóstico y manejo de la hipomagnesemia. Current Nutrition Reports, 2026. https://link.springer.com/article/10.1007/s13668-026-00745-5 [5]  Zinc: Fact Sheet for Health Professionals. NIH Office of Dietary Supplements. https://ods.od.nih.gov/factsheets/zinc-healthprofessional/ [6]  Revisión sobre el estado de zinc y su dificultad de evaluación (zinc plasmático y redistribución). PubMed Central, PMC3142737. https://pmc.ncbi.nlm.nih.gov/articles/PMC3142737 [7]  Seidel S, Kreutzer R, et al. Assessment of commercial laboratories performing hair mineral analysis. JAMA 2001;285(1):67-72. https://pubmed.ncbi.nlm.nih.gov/11150111/ [8]  Aetna. Clinical Policy Bulletin 0300: Hair Analysis. https://www.aetna.com/cpb/medical/data/300_399/0300.html [9]  Validity of hair mineral testing (postura que defiende su fiabilidad con laboratorios adecuados). Biol Trace Elem Res 2002;87(1-3):1-28. https://pubmed.ncbi.nlm.nih.gov/12117220/",
+      "label": "[1]  Revisión sobre la evaluación del estado de magnesio y la revisión"
+    },
+    {
+      "id": "nuviota-5-46",
+      "type": "text",
+      "value": "¿Quieres una valoración personalizada?",
+      "label": "¿Quieres una valoración personalizada?"
+    },
+    {
+      "id": "nuviota-5-47",
+      "type": "text",
+      "value": "Agenda tu consulta presencial en CDMX o por videollamada.",
+      "label": "Agenda tu consulta presencial en CDMX o por videollamada."
+    },
+    {
+      "id": "nuviota-5-48",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20vi%20su%20blog%20y%20quiero%20agendar%20una%20cita.",
+      "label": "Agendar cita"
+    },
+    {
+      "id": "nuviota-5-49",
+      "type": "text",
+      "value": "← Volver al blog",
+      "label": "← Volver al blog"
+    },
+    {
+      "id": "nuviota-5-50",
+      "type": "link",
+      "value": "/blog/",
+      "label": "← Volver al blog"
+    },
+    {
+      "id": "nuviota-5-51",
+      "type": "link",
+      "value": "/",
+      "label": "NUVIOTA"
+    },
+    {
+      "id": "nuviota-5-52",
+      "type": "image",
+      "value": "/img/logo-nuviota.png",
+      "label": "Logo Nuviota"
+    },
+    {
+      "id": "nuviota-5-53",
+      "type": "text",
+      "value": "by enfermeramicrobiota",
+      "label": "by enfermeramicrobiota"
+    },
+    {
+      "id": "nuviota-5-54",
+      "type": "image",
+      "value": "/img/icono-whatsapp.png",
+      "label": "WhatsApp"
+    },
+    {
+      "id": "nuviota-5-55",
+      "type": "text",
+      "value": "© 2026 NUVIOTA Salud Integral",
+      "label": "© 2026 NUVIOTA Salud Integral"
+    },
+    {
+      "id": "nuviota-5-56",
+      "type": "link",
+      "value": "/#privacidad",
+      "label": "Política de Privacidad"
+    }
+  ]
+}

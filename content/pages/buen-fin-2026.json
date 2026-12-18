@@ -1,0 +1,371 @@
+{
+  "path": "/buen-fin-2026/",
+  "entries": [
+    {
+      "id": "nuviota-3-1",
+      "type": "text",
+      "value": "Buen Fin 2026 | NUVIOTA",
+      "label": "Buen Fin 2026 | NUVIOTA"
+    },
+    {
+      "id": "nuviota-3-2",
+      "type": "attribute",
+      "value": "Promociones del Buen Fin 2026 de NUVIOTA, del 13 al 17 de noviembre.",
+      "label": "nuviota-3-2"
+    },
+    {
+      "id": "nuviota-3-3",
+      "type": "link",
+      "value": "#main",
+      "label": "Saltar al contenido"
+    },
+    {
+      "id": "nuviota-3-4",
+      "type": "image",
+      "value": "/img/logo-nuviota.png",
+      "label": "NUVIOTA"
+    },
+    {
+      "id": "nuviota-3-5",
+      "type": "link",
+      "value": "/",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-3-6",
+      "type": "link",
+      "value": "/#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-3-7",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Tienda"
+    },
+    {
+      "id": "nuviota-3-8",
+      "type": "link",
+      "value": "/#proceso",
+      "label": "Cómo trabajamos"
+    },
+    {
+      "id": "nuviota-3-9",
+      "type": "link",
+      "value": "/#sintomas",
+      "label": "Síntomas"
+    },
+    {
+      "id": "nuviota-3-10",
+      "type": "link",
+      "value": "/#equipo",
+      "label": "Equipo"
+    },
+    {
+      "id": "nuviota-3-11",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Sedes"
+    },
+    {
+      "id": "nuviota-3-12",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-3-13",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-3-14",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20NUVIOTA",
+      "label": "Agendar cita"
+    },
+    {
+      "id": "nuviota-3-15",
+      "type": "text",
+      "value": "Buen Fin 2026",
+      "label": "Buen Fin 2026"
+    },
+    {
+      "id": "nuviota-3-16",
+      "type": "text",
+      "value": "El Buen Fin ya viene — 13 al 17 de noviembre · El fin de semana más barato del año · Ver promociones",
+      "label": "El Buen Fin ya viene — 13 al 17 de noviembre · El fin de semana más ba"
+    },
+    {
+      "id": "nuviota-3-17",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20vi%20que%20tienen%20promociones%20del%20Buen%20Fin.%20Quiero%20m%C3%A1s%20informaci%C3%B3n",
+      "label": "Ver promociones"
+    },
+    {
+      "id": "nuviota-3-18",
+      "type": "text",
+      "value": "🎉 ¡Tenemos promociones del Buen Fin! Del 13 al 17 de noviembre. Escríbenos.",
+      "label": "🎉 ¡Tenemos promociones del Buen Fin! Del 13 al 17 de noviembre. Escríb"
+    },
+    {
+      "id": "nuviota-3-19",
+      "type": "text",
+      "value": "La finalidad del Buen Fin: cuidar tu bolsillo y tu salud",
+      "label": "La finalidad del Buen Fin: cuidar tu bolsillo y tu salud"
+    },
+    {
+      "id": "nuviota-3-20",
+      "type": "text",
+      "value": "El Buen Fin es uno de los fines de semana de promociones más esperados del año en México. Su finalidad es simple: que las familias aprovechen descuentos para adquirir con tranquilidad lo que realmente necesitan. En NUVIOTA lo vivimos con un propósito más profundo: que este Buen Fin inviertas en tu bienestar desde la raíz, desde tu microbiota.",
+      "label": "El Buen Fin es uno de los fines de semana de promociones más esperados"
+    },
+    {
+      "id": "nuviota-3-21",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20las%20promociones%20del%20Buen%20Fin%202026%20de%20NUVIOTA",
+      "label": "Quiero mi promoción del Buen Fin"
+    },
+    {
+      "id": "nuviota-3-22",
+      "type": "image",
+      "value": "/img/popup-buen-fin.webp",
+      "label": "NUVIOTA Promociones Buen Fin, del 13 al 17 de noviembre. Salud desde t"
+    },
+    {
+      "id": "nuviota-3-23",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20las%20promociones%20del%20Buen%20Fin%202026%20de%20NUVIOTA",
+      "label": "Contáctanos por WhatsApp ↗"
+    },
+    {
+      "id": "nuviota-3-24",
+      "type": "text",
+      "value": "Cuidamos tu salud desde tu microbiota",
+      "label": "Cuidamos tu salud desde tu microbiota"
+    },
+    {
+      "id": "nuviota-3-25",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20NUVIOTA",
+      "label": "Agenda tu cita ↗"
+    },
+    {
+      "id": "nuviota-3-26",
+      "type": "image",
+      "value": "/img/logo-nuviota.png",
+      "label": "NUVIOTA"
+    },
+    {
+      "id": "nuviota-3-27",
+      "type": "text",
+      "value": "Nutrición y microbiota intestinal.",
+      "label": "Nutrición y microbiota intestinal."
+    },
+    {
+      "id": "nuviota-3-28",
+      "type": "text",
+      "value": "Empresa mexicana de salud integrativa con base científica.",
+      "label": "Empresa mexicana de salud integrativa con base científica."
+    },
+    {
+      "id": "nuviota-3-29",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20NUVIOTA",
+      "label": "Hablar con un asesor ↗"
+    },
+    {
+      "id": "nuviota-3-30",
+      "type": "text",
+      "value": "Navegación",
+      "label": "Navegación"
+    },
+    {
+      "id": "nuviota-3-31",
+      "type": "link",
+      "value": "/#top",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-3-32",
+      "type": "link",
+      "value": "/#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-3-33",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Tienda"
+    },
+    {
+      "id": "nuviota-3-34",
+      "type": "link",
+      "value": "/#proceso",
+      "label": "Cómo trabajamos"
+    },
+    {
+      "id": "nuviota-3-35",
+      "type": "link",
+      "value": "/#sintomas",
+      "label": "Síntomas"
+    },
+    {
+      "id": "nuviota-3-36",
+      "type": "link",
+      "value": "/#equipo",
+      "label": "Equipo"
+    },
+    {
+      "id": "nuviota-3-37",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Sedes"
+    },
+    {
+      "id": "nuviota-3-38",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-3-39",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-3-40",
+      "type": "text",
+      "value": "Servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-3-41",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Consulta nutricional con enfoque en microbiota"
+    },
+    {
+      "id": "nuviota-3-42",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Programa Microbiota 360°"
+    },
+    {
+      "id": "nuviota-3-43",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Programa Equilibrio Mineral"
+    },
+    {
+      "id": "nuviota-3-44",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Programa Doble: Microbiota + Minerales"
+    },
+    {
+      "id": "nuviota-3-45",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Seguimiento post-programa"
+    },
+    {
+      "id": "nuviota-3-46",
+      "type": "text",
+      "value": "Visítanos",
+      "label": "Visítanos"
+    },
+    {
+      "id": "nuviota-3-47",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Hipódromo Condesa Tlaxcala 177, consultorio 405"
+    },
+    {
+      "id": "nuviota-3-48",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Clavería, Azcapotzalco Av. Cuitláhuac 2936"
+    },
+    {
+      "id": "nuviota-3-49",
+      "type": "link",
+      "value": "tel:+525531318012",
+      "label": "55 3131 8012"
+    },
+    {
+      "id": "nuviota-3-50",
+      "type": "link",
+      "value": "https://wa.me/525531318012",
+      "label": "WhatsApp 55 3131 8012"
+    },
+    {
+      "id": "nuviota-3-51",
+      "type": "link",
+      "value": "/privacidad/",
+      "label": "Aviso de privacidad"
+    },
+    {
+      "id": "nuviota-3-52",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-3-53",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-3-54",
+      "type": "link",
+      "value": "https://www.facebook.com/NUVIOTACDMX",
+      "label": "f"
+    },
+    {
+      "id": "nuviota-3-55",
+      "type": "link",
+      "value": "https://www.instagram.com/nuviotamx/",
+      "label": "◎"
+    },
+    {
+      "id": "nuviota-3-56",
+      "type": "link",
+      "value": "https://www.tiktok.com/@enfermeramicrobiota",
+      "label": "♪"
+    },
+    {
+      "id": "nuviota-3-57",
+      "type": "image",
+      "value": "/img/icono-whatsapp.png",
+      "label": "nuviota-3-57"
+    },
+    {
+      "id": "nuviota-3-58",
+      "type": "text",
+      "value": "×",
+      "label": "×"
+    },
+    {
+      "id": "nuviota-3-59",
+      "type": "text",
+      "value": "Agenda tu cita",
+      "label": "Agenda tu cita"
+    },
+    {
+      "id": "nuviota-3-60",
+      "type": "text",
+      "value": "Completa tus datos y te llevaremos a WhatsApp para atenderte.",
+      "label": "Completa tus datos y te llevaremos a WhatsApp para atenderte."
+    },
+    {
+      "id": "nuviota-3-61",
+      "type": "text",
+      "value": "Continuar por WhatsApp ↗",
+      "label": "Continuar por WhatsApp ↗"
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+backend:
+  name: git-gateway
+  branch: main
+locale: es
+media_folder: img/uploads
+public_folder: /img/uploads
+collections:
+- name: paginas
+  label: Contenido de páginas
+  label_singular: Página
+  description: Edita textos, imágenes, enlaces y metadatos de las páginas existentes.
+  files:
+  - name: home
+    label: /
+    file: content/pages/home.json
+    fields:
+    - label: Ruta de página
+      name: path
+      widget: string
+      required: true
+    - label: Elementos editables
+      name: entries
+      widget: list
+      summary: '{{fields.label}}'
+      collapsed: true
+      fields:
+      - label: Elemento
+        name: label
+        widget: string
+        required: true
+      - label: Tipo
+        name: type
+        widget: select
+        options:
+        - text
+        - image
+        - link
+        - attribute
+        default: text
+      - label: Contenido / URL
+        name: value
+        widget: text
+        required: false
+      - label: Identificador interno
+        name: id
+        widget: string
+        required: true
+  - name: quienes-somos
+    label: /quienes-somos/
+    file: content/pages/quienes-somos.json
+    fields:
+    - label: Ruta de página
+      name: path
+      widget: string
+      required: true
+    - label: Elementos editables
+      name: entries
+      widget: list
+      summary: '{{fields.label}}'
+      collapsed: true
+      fields:
+      - label: Elemento
+        name: label
+        widget: string
+        required: true
+      - label: Tipo
+        name: type
+        widget: select
+        options:
+        - text
+        - image
+        - link
+        - attribute
+        default: text
+      - label: Contenido / URL
+        name: value
+        widget: text
+        required: false
+      - label: Identificador interno
+        name: id
+        widget: string
+        required: true
+  - name: buen-fin-2026
+    label: /buen-fin-2026/
+    file: content/pages/buen-fin-2026.json
+    fields:
+    - label: Ruta de página
+      name: path
+      widget: string
+      required: true
+    - label: Elementos editables
+      name: entries
+      widget: list
+      summary: '{{fields.label}}'
+      collapsed: true
+      fields:
+      - label: Elemento
+        name: label
+        widget: string
+        required: true
+      - label: Tipo
+        name: type
+        widget: select
+        options:
+        - text
+        - image
+        - link
+        - attribute
+        default: text
+      - label: Contenido / URL
+        name: value
+        widget: text
+        required: false
+      - label: Identificador interno
+        name: id
+        widget: string
+        required: true
+  - name: blog
+    label: /blog/
+    file: content/pages/blog.json
+    fields:
+    - label: Ruta de página
+      name: path
+      widget: string
+      required: true
+    - label: Elementos editables
+      name: entries
+      widget: list
+      summary: '{{fields.label}}'
+      collapsed: true
+      fields:
+      - label: Elemento
+        name: label
+        widget: string
+        required: true
+      - label: Tipo
+        name: type
+        widget: select
+        options:
+        - text
+        - image
+        - link
+        - attribute
+        default: text
+      - label: Contenido / URL
+        name: value
+        widget: text
+        required: false
+      - label: Identificador interno
+        name: id
+        widget: string
+        required: true
+  - name: blog-manifiesto-nuviota
+    label: /blog/manifiesto-nuviota/
+    file: content/pages/blog-manifiesto-nuviota.json
+    fields:
+    - label: Ruta de página
+      name: path
+      widget: string
+      required: true
+    - label: Elementos editables
+      name: entries
+      widget: list
+      summary: '{{fields.label}}'
+      collapsed: true
+      fields:
+      - label: Elemento
+        name: label
+        widget: string
+        required: true
+      - label: Tipo
+        name: type
+        widget: select
+        options:
+        - text
+        - image
+        - link
+        - attribute
+        default: text
+      - label: Contenido / URL
+        name: value
+        widget: text
+        required: false
+      - label: Identificador interno
+        name: id
+        widget: string
+        required: true
+  - name: blog-quantose-ri-un-analisis-que-nos-predice-tu-salud-a-futuro
+    label: /blog/quantose-ri-un-analisis-que-nos-predice-tu-salud-a-futuro/
+    file: content/pages/blog-quantose-ri-un-analisis-que-nos-predice-tu-salud-a-futuro.json
+    fields:
+    - label: Ruta de página
+      name: path
+      widget: string
+      required: true
+    - label: Elementos editables
+      name: entries
+      widget: list
+      summary: '{{fields.label}}'
+      collapsed: true
+      fields:
+      - label: Elemento
+        name: label
+        widget: string
+        required: true
+      - label: Tipo
+        name: type
+        widget: select
+        options:
+        - text
+        - image
+        - link
+        - attribute
+        default: text
+      - label: Contenido / URL
+        name: value
+        widget: text
+        required: false
+      - label: Identificador interno
+        name: id
+        widget: string
+        required: true
+  - name: blog-hashimoto-que-le-pasa-a-tu-tiroides-y-por-que-tu-intestino-importa
+    label: /blog/hashimoto-que-le-pasa-a-tu-tiroides-y-por-que-tu-intestino-importa/
+    file: content/pages/blog-hashimoto-que-le-pasa-a-tu-tiroides-y-por-que-tu-intestino-importa.json
+    fields:
+    - label: Ruta de página
+      name: path
+      widget: string
+      required: true
+    - label: Elementos editables
+      name: entries
+      widget: list
+      summary: '{{fields.label}}'
+      collapsed: true
+      fields:
+      - label: Elemento
+        name: label
+        widget: string
+        required: true
+      - label: Tipo
+        name: type
+        widget: select
+        options:
+        - text
+        - image
+        - link
+        - attribute
+        default: text
+      - label: Contenido / URL
+        name: value
+        widget: text
+        required: false
+      - label: Identificador interno
+        name: id
+        widget: string
+        required: true
+  - name: blog-el-eje-intestino-cerebro-ansiedad-animo-bajo-y-salud-intestinal
+    label: /blog/el-eje-intestino-cerebro-ansiedad-animo-bajo-y-salud-intestinal/
+    file: content/pages/blog-el-eje-intestino-cerebro-ansiedad-animo-bajo-y-salud-intestinal.json
+    fields:
+    - label: Ruta de página
+      name: path
+      widget: string
+      required: true
+    - label: Elementos editables
+      name: entries
+      widget: list
+      summary: '{{fields.label}}'
+      collapsed: true
+      fields:
+      - label: Elemento
+        name: label
+        widget: string
+        required: true
+      - label: Tipo
+        name: type
+        widget: select
+        options:
+        - text
+        - image
+        - link
+        - attribute
+        default: text
+      - label: Contenido / URL
+        name: value
+        widget: text
+        required: false
+      - label: Identificador interno
+        name: id
+        widget: string
+        required: true
+  - name: privacidad
+    label: /privacidad/
+    file: content/pages/privacidad.json
+    fields:
+    - label: Ruta de página
+      name: path
+      widget: string
+      required: true
+    - label: Elementos editables
+      name: entries
+      widget: list
+      summary: '{{fields.label}}'
+      collapsed: true
+      fields:
+      - label: Elemento
+        name: label
+        widget: string
+        required: true
+      - label: Tipo
+        name: type
+        widget: select
+        options:
+        - text
+        - image
+        - link
+        - attribute
+        default: text
+      - label: Contenido / URL
+        name: value
+        widget: text
+        required: false
+      - label: Identificador interno
+        name: id
+        widget: string
+        required: true
+  - name: salud-digestiva
+    label: /salud-digestiva/
+    file: content/pages/salud-digestiva.json
+    fields:
+    - label: Ruta de página
+      name: path
+      widget: string
+      required: true
+    - label: Elementos editables
+      name: entries
+      widget: list
+      summary: '{{fields.label}}'
+      collapsed: true
+      fields:
+      - label: Elemento
+        name: label
+        widget: string
+        required: true
+      - label: Tipo
+        name: type
+        widget: select
+        options:
+        - text
+        - image
+        - link
+        - attribute
+        default: text
+      - label: Contenido / URL
+        name: value
+        widget: text
+        required: false
+      - label: Identificador interno
+        name: id
+        widget: string
+        required: true
+  - name: servicios
+    label: /servicios/
+    file: content/pages/servicios.json
+    fields:
+    - label: Ruta de página
+      name: path
+      widget: string
+      required: true
+    - label: Elementos editables
+      name: entries
+      widget: list
+      summary: '{{fields.label}}'
+      collapsed: true
+      fields:
+      - label: Elemento
+        name: label
+        widget: string
+        required: true
+      - label: Tipo
+        name: type
+        widget: select
+        options:
+        - text
+        - image
+        - link
+        - attribute
+        default: text
+      - label: Contenido / URL
+        name: value
+        widget: text
+        required: false
+      - label: Identificador interno
+        name: id
+        widget: string
+        required: true

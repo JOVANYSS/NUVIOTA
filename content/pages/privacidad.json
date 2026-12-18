@@ -1,0 +1,461 @@
+{
+  "path": "/privacidad/",
+  "entries": [
+    {
+      "id": "nuviota-9-1",
+      "type": "text",
+      "value": "Aviso de privacidad | NUVIOTA",
+      "label": "Aviso de privacidad | NUVIOTA"
+    },
+    {
+      "id": "nuviota-9-2",
+      "type": "attribute",
+      "value": "Consulta de nutrición con enfoque en microbiota intestinal en CDMX (Condesa y Clavería) o por videollamada. Inflamación, gases, gastritis, colitis y colon irritable. Agenda tu valoración.",
+      "label": "nuviota-9-2"
+    },
+    {
+      "id": "nuviota-9-3",
+      "type": "link",
+      "value": "/",
+      "label": "← Volver al inicio"
+    },
+    {
+      "id": "nuviota-9-4",
+      "type": "text",
+      "value": "Política de privacidad",
+      "label": "Política de privacidad"
+    },
+    {
+      "id": "nuviota-9-5",
+      "type": "text",
+      "value": "Última actualización: 18 de septiembre de 2026",
+      "label": "Última actualización: 18 de septiembre de 2026"
+    },
+    {
+      "id": "nuviota-9-6",
+      "type": "text",
+      "value": "En",
+      "label": "En"
+    },
+    {
+      "id": "nuviota-9-7",
+      "type": "text",
+      "value": "Nuviota",
+      "label": "Nuviota"
+    },
+    {
+      "id": "nuviota-9-8",
+      "type": "text",
+      "value": ", nos comprometemos a proteger la privacidad y los datos personales de nuestros usuarios. Esta Política de Privacidad describe cómo recopilamos, utilizamos, almacenamos y protegemos la información personal que compartes con nosotros a través de nuestro sitio web",
+      "label": ", nos comprometemos a proteger la privacidad y los datos personales de"
+    },
+    {
+      "id": "nuviota-9-9",
+      "type": "text",
+      "value": "www.nuviota.mx",
+      "label": "www.nuviota.mx"
+    },
+    {
+      "id": "nuviota-9-10",
+      "type": "text",
+      "value": ".",
+      "label": "."
+    },
+    {
+      "id": "nuviota-9-11",
+      "type": "text",
+      "value": "1. Información que Recopilamos",
+      "label": "1. Información que Recopilamos"
+    },
+    {
+      "id": "nuviota-9-12",
+      "type": "text",
+      "value": "Podemos recopilar los siguientes tipos de información:",
+      "label": "Podemos recopilar los siguientes tipos de información:"
+    },
+    {
+      "id": "nuviota-9-13",
+      "type": "text",
+      "value": "Información personal identificable:",
+      "label": "Información personal identificable:"
+    },
+    {
+      "id": "nuviota-9-14",
+      "type": "text",
+      "value": "Puede incluir datos como nombre, correo electrónico, número de teléfono, dirección y cualquier otra información que los usuarios proporcionen voluntariamente al completar formularios, solicitar información, contratar servicios o comunicarse con nosotros a través del sitio web.",
+      "label": "Puede incluir datos como nombre, correo electrónico, número de teléfon"
+    },
+    {
+      "id": "nuviota-9-15",
+      "type": "text",
+      "value": "Información no personal:",
+      "label": "Información no personal:"
+    },
+    {
+      "id": "nuviota-9-16",
+      "type": "text",
+      "value": "Podemos recopilar información técnica relacionada con la navegación, como dirección IP, tipo de dispositivo, sistema operativo, tipo de navegador, páginas visitadas, ubicación geográfica aproximada y otros datos que nos ayuden a analizar y mejorar el funcionamiento y la experiencia de nuestro sitio web.",
+      "label": "Podemos recopilar información técnica relacionada con la navegación, c"
+    },
+    {
+      "id": "nuviota-9-17",
+      "type": "text",
+      "value": "2. Uso de la Información",
+      "label": "2. Uso de la Información"
+    },
+    {
+      "id": "nuviota-9-18",
+      "type": "text",
+      "value": "La información recopilada podrá utilizarse para:",
+      "label": "La información recopilada podrá utilizarse para:"
+    },
+    {
+      "id": "nuviota-9-19",
+      "type": "text",
+      "value": "Proporcionar información sobre nuestros servicios y productos.",
+      "label": "Proporcionar información sobre nuestros servicios y productos."
+    },
+    {
+      "id": "nuviota-9-20",
+      "type": "text",
+      "value": "Atender y dar seguimiento a solicitudes, preguntas o mensajes enviados por los usuarios.",
+      "label": "Atender y dar seguimiento a solicitudes, preguntas o mensajes enviados"
+    },
+    {
+      "id": "nuviota-9-21",
+      "type": "text",
+      "value": "Comunicarnos con los usuarios cuando sea necesario en relación con los servicios solicitados.",
+      "label": "Comunicarnos con los usuarios cuando sea necesario en relación con los"
+    },
+    {
+      "id": "nuviota-9-22",
+      "type": "text",
+      "value": "Mejorar, personalizar y optimizar la experiencia de navegación en nuestro sitio web.",
+      "label": "Mejorar, personalizar y optimizar la experiencia de navegación en nues"
+    },
+    {
+      "id": "nuviota-9-23",
+      "type": "text",
+      "value": "Analizar el funcionamiento y uso del sitio para mejorar nuestros servicios y operaciones.",
+      "label": "Analizar el funcionamiento y uso del sitio para mejorar nuestros servi"
+    },
+    {
+      "id": "nuviota-9-24",
+      "type": "text",
+      "value": "Cumplir con las obligaciones legales que resulten aplicables.",
+      "label": "Cumplir con las obligaciones legales que resulten aplicables."
+    },
+    {
+      "id": "nuviota-9-25",
+      "type": "text",
+      "value": "3. Cookies y Tecnologías Similares",
+      "label": "3. Cookies y Tecnologías Similares"
+    },
+    {
+      "id": "nuviota-9-26",
+      "type": "text",
+      "value": "Nuestro sitio web puede utilizar cookies y tecnologías similares para mejorar la experiencia de navegación, analizar el uso del sitio y, cuando corresponda, personalizar contenido.",
+      "label": "Nuestro sitio web puede utilizar cookies y tecnologías similares para "
+    },
+    {
+      "id": "nuviota-9-27",
+      "type": "text",
+      "value": "Las cookies son pequeños archivos que se almacenan en el dispositivo del usuario cuando visita un sitio web. El usuario puede configurar su navegador para bloquear o eliminar las cookies. Sin embargo, hacerlo podría afectar algunas funcionalidades o características del sitio.",
+      "label": "Las cookies son pequeños archivos que se almacenan en el dispositivo d"
+    },
+    {
+      "id": "nuviota-9-28",
+      "type": "text",
+      "value": "4. Compartir la Información",
+      "label": "4. Compartir la Información"
+    },
+    {
+      "id": "nuviota-9-29",
+      "type": "text",
+      "value": "En",
+      "label": "En"
+    },
+    {
+      "id": "nuviota-9-30",
+      "type": "text",
+      "value": "Nuviota",
+      "label": "Nuviota"
+    },
+    {
+      "id": "nuviota-9-31",
+      "type": "text",
+      "value": "no vendemos ni comercializamos los datos personales de nuestros usuarios.",
+      "label": "no vendemos ni comercializamos los datos personales de nuestros usuari"
+    },
+    {
+      "id": "nuviota-9-32",
+      "type": "text",
+      "value": "La información podrá ser compartida únicamente cuando sea necesario para la prestación de determinados servicios, operación del sitio web o cumplimiento de obligaciones legales, incluyendo:",
+      "label": "La información podrá ser compartida únicamente cuando sea necesario pa"
+    },
+    {
+      "id": "nuviota-9-33",
+      "type": "text",
+      "value": "Proveedores de servicios:",
+      "label": "Proveedores de servicios:"
+    },
+    {
+      "id": "nuviota-9-34",
+      "type": "text",
+      "value": "Podemos utilizar proveedores externos que nos apoyen en servicios como alojamiento web, mantenimiento tecnológico, análisis, comunicación, marketing u otros servicios necesarios para la operación de nuestro sitio.",
+      "label": "Podemos utilizar proveedores externos que nos apoyen en servicios como"
+    },
+    {
+      "id": "nuviota-9-35",
+      "type": "text",
+      "value": "Cumplimiento legal:",
+      "label": "Cumplimiento legal:"
+    },
+    {
+      "id": "nuviota-9-36",
+      "type": "text",
+      "value": "Podemos proporcionar información cuando sea necesario para cumplir con una obligación legal, requerimiento de una autoridad competente, procedimiento judicial o para proteger nuestros derechos, bienes, usuarios o la seguridad de terceros.",
+      "label": "Podemos proporcionar información cuando sea necesario para cumplir con"
+    },
+    {
+      "id": "nuviota-9-37",
+      "type": "text",
+      "value": "5. Seguridad de los Datos",
+      "label": "5. Seguridad de los Datos"
+    },
+    {
+      "id": "nuviota-9-38",
+      "type": "text",
+      "value": "En",
+      "label": "En"
+    },
+    {
+      "id": "nuviota-9-39",
+      "type": "text",
+      "value": "Nuviota",
+      "label": "Nuviota"
+    },
+    {
+      "id": "nuviota-9-40",
+      "type": "text",
+      "value": "implementamos medidas razonables de seguridad administrativas, técnicas y físicas destinadas a proteger los datos personales contra pérdida, acceso no autorizado, alteración, divulgación o uso indebido.",
+      "label": "implementamos medidas razonables de seguridad administrativas, técnica"
+    },
+    {
+      "id": "nuviota-9-41",
+      "type": "text",
+      "value": "No obstante, ningún método de transmisión o almacenamiento de información a través de Internet puede garantizar una seguridad absoluta.",
+      "label": "No obstante, ningún método de transmisión o almacenamiento de informac"
+    },
+    {
+      "id": "nuviota-9-42",
+      "type": "text",
+      "value": "Cuando corresponda, utilizamos tecnologías de seguridad, como certificados SSL/TLS, para ayudar a proteger la información transmitida entre el usuario y nuestro sitio web.",
+      "label": "Cuando corresponda, utilizamos tecnologías de seguridad, como certific"
+    },
+    {
+      "id": "nuviota-9-43",
+      "type": "text",
+      "value": "6. Derechos de los Usuarios",
+      "label": "6. Derechos de los Usuarios"
+    },
+    {
+      "id": "nuviota-9-44",
+      "type": "text",
+      "value": "De conformidad con la legislación aplicable en materia de protección de datos personales, los usuarios pueden tener derecho a:",
+      "label": "De conformidad con la legislación aplicable en materia de protección d"
+    },
+    {
+      "id": "nuviota-9-45",
+      "type": "text",
+      "value": "Acceder a sus datos personales.",
+      "label": "Acceder a sus datos personales."
+    },
+    {
+      "id": "nuviota-9-46",
+      "type": "text",
+      "value": "Solicitar la corrección o actualización de sus datos.",
+      "label": "Solicitar la corrección o actualización de sus datos."
+    },
+    {
+      "id": "nuviota-9-47",
+      "type": "text",
+      "value": "Solicitar la cancelación de sus datos cuando corresponda.",
+      "label": "Solicitar la cancelación de sus datos cuando corresponda."
+    },
+    {
+      "id": "nuviota-9-48",
+      "type": "text",
+      "value": "Oponerse al uso de sus datos personales en determinados casos.",
+      "label": "Oponerse al uso de sus datos personales en determinados casos."
+    },
+    {
+      "id": "nuviota-9-49",
+      "type": "text",
+      "value": "Solicitar información relacionada con el tratamiento de sus datos personales.",
+      "label": "Solicitar información relacionada con el tratamiento de sus datos pers"
+    },
+    {
+      "id": "nuviota-9-50",
+      "type": "text",
+      "value": "Para ejercer estos derechos o realizar cualquier consulta relacionada con el tratamiento de sus datos personales, puedes comunicarte con nosotros a través del siguiente correo electrónico:",
+      "label": "Para ejercer estos derechos o realizar cualquier consulta relacionada "
+    },
+    {
+      "id": "nuviota-9-51",
+      "type": "text",
+      "value": "nuviotamx@gmail.com",
+      "label": "nuviotamx@gmail.com"
+    },
+    {
+      "id": "nuviota-9-52",
+      "type": "text",
+      "value": "7. Enlaces a Otros Sitios Web",
+      "label": "7. Enlaces a Otros Sitios Web"
+    },
+    {
+      "id": "nuviota-9-53",
+      "type": "text",
+      "value": "Nuestro sitio web puede contener enlaces a sitios web, plataformas o servicios de terceros.",
+      "label": "Nuestro sitio web puede contener enlaces a sitios web, plataformas o s"
+    },
+    {
+      "id": "nuviota-9-54",
+      "type": "text",
+      "value": "Nuviota",
+      "label": "Nuviota"
+    },
+    {
+      "id": "nuviota-9-55",
+      "type": "text",
+      "value": "no es responsable de las políticas de privacidad, contenido o prácticas de protección de datos de dichos sitios externos. Recomendamos revisar las políticas de privacidad correspondientes antes de proporcionar información personal en sitios de terceros.",
+      "label": "no es responsable de las políticas de privacidad, contenido o práctica"
+    },
+    {
+      "id": "nuviota-9-56",
+      "type": "text",
+      "value": "8. Cambios en la Política de Privacidad",
+      "label": "8. Cambios en la Política de Privacidad"
+    },
+    {
+      "id": "nuviota-9-57",
+      "type": "text",
+      "value": "Nuviota",
+      "label": "Nuviota"
+    },
+    {
+      "id": "nuviota-9-58",
+      "type": "text",
+      "value": "se reserva el derecho de actualizar o modificar esta Política de Privacidad en cualquier momento.",
+      "label": "se reserva el derecho de actualizar o modificar esta Política de Priva"
+    },
+    {
+      "id": "nuviota-9-59",
+      "type": "text",
+      "value": "Cualquier modificación será publicada en esta misma página e incluirá la fecha de actualización correspondiente.",
+      "label": "Cualquier modificación será publicada en esta misma página e incluirá "
+    },
+    {
+      "id": "nuviota-9-60",
+      "type": "text",
+      "value": "Recomendamos a los usuarios revisar periódicamente esta Política de Privacidad para conocer cualquier cambio en la forma en que tratamos y protegemos sus datos personales.",
+      "label": "Recomendamos a los usuarios revisar periódicamente esta Política de Pr"
+    },
+    {
+      "id": "nuviota-9-61",
+      "type": "text",
+      "value": "9. Contacto",
+      "label": "9. Contacto"
+    },
+    {
+      "id": "nuviota-9-62",
+      "type": "text",
+      "value": "Si tienes alguna pregunta, comentario o solicitud relacionada con esta Política de Privacidad o con el tratamiento de tus datos personales, puedes comunicarte con nosotros a través del siguiente correo electrónico:",
+      "label": "Si tienes alguna pregunta, comentario o solicitud relacionada con esta"
+    },
+    {
+      "id": "nuviota-9-63",
+      "type": "text",
+      "value": "nuviotamx@gmail.com",
+      "label": "nuviotamx@gmail.com"
+    },
+    {
+      "id": "nuviota-9-64",
+      "type": "text",
+      "value": "NUVIOTA",
+      "label": "NUVIOTA"
+    },
+    {
+      "id": "nuviota-9-65",
+      "type": "text",
+      "value": "by enfermeramicrobiota",
+      "label": "by enfermeramicrobiota"
+    },
+    {
+      "id": "nuviota-9-66",
+      "type": "text",
+      "value": "Temas de salud digestiva",
+      "label": "Temas de salud digestiva"
+    },
+    {
+      "id": "nuviota-9-67",
+      "type": "text",
+      "value": "Inflamación y gases",
+      "label": "Inflamación y gases"
+    },
+    {
+      "id": "nuviota-9-68",
+      "type": "text",
+      "value": "Gastritis y reflujo",
+      "label": "Gastritis y reflujo"
+    },
+    {
+      "id": "nuviota-9-69",
+      "type": "text",
+      "value": "Colitis y colon irritable",
+      "label": "Colitis y colon irritable"
+    },
+    {
+      "id": "nuviota-9-70",
+      "type": "text",
+      "value": "Diarrea y estreñimiento",
+      "label": "Diarrea y estreñimiento"
+    },
+    {
+      "id": "nuviota-9-71",
+      "type": "text",
+      "value": "Permeabilidad intestinal",
+      "label": "Permeabilidad intestinal"
+    },
+    {
+      "id": "nuviota-9-72",
+      "type": "text",
+      "value": "Preguntas frecuentes",
+      "label": "Preguntas frecuentes"
+    },
+    {
+      "id": "nuviota-9-73",
+      "type": "text",
+      "value": "© 2026 NUVIOTA Salud Integral",
+      "label": "© 2026 NUVIOTA Salud Integral"
+    },
+    {
+      "id": "nuviota-9-74",
+      "type": "text",
+      "value": "Política de Privacidad",
+      "label": "Política de Privacidad"
+    },
+    {
+      "id": "nuviota-9-75",
+      "type": "text",
+      "value": "×",
+      "label": "×"
+    },
+    {
+      "id": "nuviota-9-76",
+      "type": "text",
+      "value": "Primer paso",
+      "label": "Primer paso"
+    }
+  ]
+}

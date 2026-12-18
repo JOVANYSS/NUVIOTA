@@ -1,0 +1,461 @@
+{
+  "path": "/quienes-somos/",
+  "entries": [
+    {
+      "id": "nuviota-2-1",
+      "type": "text",
+      "value": "¿Quiénes somos? | NUVIOTA — Salud integrativa con base científica",
+      "label": "¿Quiénes somos? | NUVIOTA — Salud integrativa con base científica"
+    },
+    {
+      "id": "nuviota-2-2",
+      "type": "attribute",
+      "value": "NUVIOTA es una empresa mexicana de salud integrativa con base científica. Conoce a nuestras nutriólogas, nuestros tres pilares, misión, visión y valores.",
+      "label": "nuviota-2-2"
+    },
+    {
+      "id": "nuviota-2-3",
+      "type": "link",
+      "value": "#main",
+      "label": "Saltar al contenido"
+    },
+    {
+      "id": "nuviota-2-4",
+      "type": "image",
+      "value": "/img/logo-nuviota.png",
+      "label": "NUVIOTA"
+    },
+    {
+      "id": "nuviota-2-5",
+      "type": "link",
+      "value": "/",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-2-6",
+      "type": "link",
+      "value": "/#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-2-7",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Tienda"
+    },
+    {
+      "id": "nuviota-2-8",
+      "type": "link",
+      "value": "/#proceso",
+      "label": "Cómo trabajamos"
+    },
+    {
+      "id": "nuviota-2-9",
+      "type": "link",
+      "value": "/#sintomas",
+      "label": "Síntomas"
+    },
+    {
+      "id": "nuviota-2-10",
+      "type": "link",
+      "value": "/#equipo",
+      "label": "Equipo"
+    },
+    {
+      "id": "nuviota-2-11",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Sedes"
+    },
+    {
+      "id": "nuviota-2-12",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-2-13",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-2-14",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20NUVIOTA",
+      "label": "Agendar cita"
+    },
+    {
+      "id": "nuviota-2-15",
+      "type": "text",
+      "value": "¿Quiénes somos?",
+      "label": "¿Quiénes somos?"
+    },
+    {
+      "id": "nuviota-2-16",
+      "type": "image",
+      "value": "/img/lider-nuviota.webp",
+      "label": "Líder NUVIOTA"
+    },
+    {
+      "id": "nuviota-2-17",
+      "type": "text",
+      "value": "NUVIOTA es una empresa mexicana de salud integrativa con base científica, liderada por una Licenciada en Enfermería, reunimos rigor clínico con un trato genuinamente humano y cálido.",
+      "label": "NUVIOTA es una empresa mexicana de salud integrativa con base científi"
+    },
+    {
+      "id": "nuviota-2-18",
+      "type": "text",
+      "value": "Nuestra promesa: no nos quedamos en el síntoma; investigamos su origen y te acompañamos a recuperar tu equilibrio.",
+      "label": "Nuestra promesa: no nos quedamos en el síntoma; investigamos su origen"
+    },
+    {
+      "id": "nuviota-2-19",
+      "type": "text",
+      "value": "Escuchamos tu historia, analizamos tu contexto y diseñamos un camino personalizado para cuidar tu salud desde la raíz, con ciencia y acompañamiento cercano.",
+      "label": "Escuchamos tu historia, analizamos tu contexto y diseñamos un camino p"
+    },
+    {
+      "id": "nuviota-2-20",
+      "type": "text",
+      "value": "Nutriólogas",
+      "label": "Nutriólogas"
+    },
+    {
+      "id": "nuviota-2-21",
+      "type": "image",
+      "value": "/img/andrea-galicia.webp",
+      "label": "Lic. Andrea Galicia"
+    },
+    {
+      "id": "nuviota-2-22",
+      "type": "text",
+      "value": "Nutrición Funcional",
+      "label": "Nutrición Funcional"
+    },
+    {
+      "id": "nuviota-2-23",
+      "type": "text",
+      "value": "Licenciada en Nutrición Humana por la UAM, con formación y experiencia en microbiota intestinal, nutrigenética y síndrome metabólico. Certificada por la Facultad de Medicina de la UNAM y la Sociedad Internacional de Nutriólogos en microbiota, probióticos y SOP. Con experiencia clínica hospitalaria y en consulta privada, Andrea diseña en NUVIOTA los planes de nutrición funcional 100% personalizados, con base en los resultados objetivos de cada prueba diagnóstica.",
+      "label": "Licenciada en Nutrición Humana por la UAM, con formación y experiencia"
+    },
+    {
+      "id": "nuviota-2-24",
+      "type": "image",
+      "value": "/img/gabriela-rocha.webp",
+      "label": "Lic. Gabriela Rocha"
+    },
+    {
+      "id": "nuviota-2-25",
+      "type": "text",
+      "value": "Nutrición Integrativa",
+      "label": "Nutrición Integrativa"
+    },
+    {
+      "id": "nuviota-2-26",
+      "type": "text",
+      "value": "Licenciada en Nutrición por la UAEM, con formación y experiencia en microbiota intestinal, medicina funcional y nutrición integrativa. Con experiencia en atención de pacientes con trastornos digestivos, interpretación de laboratorios desde enfoque funcional y uso de pruebas genéticas especializadas (microbioma, sensibilidades alimentarias y metales en cabello). Ha impartido conferencias y webinars sobre salud digestiva y metabólica. En NUVIOTA diseña protocolos nutricionales 100% personalizados con base en los resultados objetivos de cada paciente.",
+      "label": "Licenciada en Nutrición por la UAEM, con formación y experiencia en mi"
+    },
+    {
+      "id": "nuviota-2-27",
+      "type": "text",
+      "value": "Nuestros tres pilares",
+      "label": "Nuestros tres pilares"
+    },
+    {
+      "id": "nuviota-2-28",
+      "type": "text",
+      "value": "Disciplina central. La Enfermera aporta la mirada sistémica del cuerpo, el diagnóstico clínico integral y el acompañamiento continuo durante todo el proceso de salud.",
+      "label": "Disciplina central. La Enfermera aporta la mirada sistémica del cuerpo"
+    },
+    {
+      "id": "nuviota-2-29",
+      "type": "text",
+      "value": "Herramienta de intervención. La nutrióloga diseña planes alimentarios 100% personalizados basados en los resultados objetivos de cada prueba genética.",
+      "label": "Herramienta de intervención. La nutrióloga diseña planes alimentarios "
+    },
+    {
+      "id": "nuviota-2-30",
+      "type": "text",
+      "value": "Fundamento científico. Las pruebas de microbiota intestinal y minerales en cabello son la evidencia objetiva que sustenta cada protocolo de tratamiento personalizado.",
+      "label": "Fundamento científico. Las pruebas de microbiota intestinal y minerale"
+    },
+    {
+      "id": "nuviota-2-31",
+      "type": "text",
+      "value": "Misión",
+      "label": "Misión"
+    },
+    {
+      "id": "nuviota-2-32",
+      "type": "text",
+      "value": "Investigar y corregir las causas raíz del desequilibrio de la microbiota intestinal de cada persona, integrando enfermería clínica, nutrición funcional y bioquímica con evidencia científica objetiva y un acompañamiento genuinamente humano en cada etapa del proceso.",
+      "label": "Investigar y corregir las causas raíz del desequilibrio de la microbio"
+    },
+    {
+      "id": "nuviota-2-33",
+      "type": "text",
+      "value": "Visión",
+      "label": "Visión"
+    },
+    {
+      "id": "nuviota-2-34",
+      "type": "text",
+      "value": "Ser la referencia en Microbiota Intestinal en México: reconocida por transformar vidas a través de protocolos personalizados con base científica en México.",
+      "label": "Ser la referencia en Microbiota Intestinal en México: reconocida por t"
+    },
+    {
+      "id": "nuviota-2-35",
+      "type": "text",
+      "value": "Nuestros valores",
+      "label": "Nuestros valores"
+    },
+    {
+      "id": "nuviota-2-36",
+      "type": "text",
+      "value": "Cada decisión clínica se basa en evidencia objetiva, nunca en suposiciones.",
+      "label": "Cada decisión clínica se basa en evidencia objetiva, nunca en suposici"
+    },
+    {
+      "id": "nuviota-2-37",
+      "type": "text",
+      "value": "No tratamos síntomas aislados. Buscamos y corregimos el desequilibrio original.",
+      "label": "No tratamos síntomas aislados. Buscamos y corregimos el desequilibrio "
+    },
+    {
+      "id": "nuviota-2-38",
+      "type": "text",
+      "value": "No desaparecemos después de la primera consulta. Estamos en todo el proceso.",
+      "label": "No desaparecemos después de la primera consulta. Estamos en todo el pr"
+    },
+    {
+      "id": "nuviota-2-39",
+      "type": "text",
+      "value": "Cuidamos tu salud desde tu microbiota",
+      "label": "Cuidamos tu salud desde tu microbiota"
+    },
+    {
+      "id": "nuviota-2-40",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20NUVIOTA",
+      "label": "Agenda tu cita ↗"
+    },
+    {
+      "id": "nuviota-2-41",
+      "type": "image",
+      "value": "/img/logo-nuviota.png",
+      "label": "NUVIOTA"
+    },
+    {
+      "id": "nuviota-2-42",
+      "type": "text",
+      "value": "Nutrición y microbiota intestinal.",
+      "label": "Nutrición y microbiota intestinal."
+    },
+    {
+      "id": "nuviota-2-43",
+      "type": "text",
+      "value": "Empresa mexicana de salud integrativa con base científica.",
+      "label": "Empresa mexicana de salud integrativa con base científica."
+    },
+    {
+      "id": "nuviota-2-44",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20NUVIOTA",
+      "label": "Hablar con un asesor ↗"
+    },
+    {
+      "id": "nuviota-2-45",
+      "type": "text",
+      "value": "Navegación",
+      "label": "Navegación"
+    },
+    {
+      "id": "nuviota-2-46",
+      "type": "link",
+      "value": "/#top",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-2-47",
+      "type": "link",
+      "value": "/#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-2-48",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Tienda"
+    },
+    {
+      "id": "nuviota-2-49",
+      "type": "link",
+      "value": "/#proceso",
+      "label": "Cómo trabajamos"
+    },
+    {
+      "id": "nuviota-2-50",
+      "type": "link",
+      "value": "/#sintomas",
+      "label": "Síntomas"
+    },
+    {
+      "id": "nuviota-2-51",
+      "type": "link",
+      "value": "/#equipo",
+      "label": "Equipo"
+    },
+    {
+      "id": "nuviota-2-52",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Sedes"
+    },
+    {
+      "id": "nuviota-2-53",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-2-54",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-2-55",
+      "type": "text",
+      "value": "Servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-2-56",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Consulta nutricional con enfoque en microbiota"
+    },
+    {
+      "id": "nuviota-2-57",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Programa Microbiota 360°"
+    },
+    {
+      "id": "nuviota-2-58",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Programa Equilibrio Mineral"
+    },
+    {
+      "id": "nuviota-2-59",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Programa Doble: Microbiota + Minerales"
+    },
+    {
+      "id": "nuviota-2-60",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Seguimiento post-programa"
+    },
+    {
+      "id": "nuviota-2-61",
+      "type": "text",
+      "value": "Visítanos",
+      "label": "Visítanos"
+    },
+    {
+      "id": "nuviota-2-62",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Hipódromo Condesa Tlaxcala 177, consultorio 405"
+    },
+    {
+      "id": "nuviota-2-63",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Clavería, Azcapotzalco Av. Cuitláhuac 2936"
+    },
+    {
+      "id": "nuviota-2-64",
+      "type": "link",
+      "value": "tel:+525531318012",
+      "label": "55 3131 8012"
+    },
+    {
+      "id": "nuviota-2-65",
+      "type": "link",
+      "value": "https://wa.me/525531318012",
+      "label": "WhatsApp 55 3131 8012"
+    },
+    {
+      "id": "nuviota-2-66",
+      "type": "link",
+      "value": "/privacidad/",
+      "label": "Aviso de privacidad"
+    },
+    {
+      "id": "nuviota-2-67",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-2-68",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-2-69",
+      "type": "link",
+      "value": "https://www.facebook.com/NUVIOTACDMX",
+      "label": "f"
+    },
+    {
+      "id": "nuviota-2-70",
+      "type": "link",
+      "value": "https://www.instagram.com/nuviotamx/",
+      "label": "◎"
+    },
+    {
+      "id": "nuviota-2-71",
+      "type": "link",
+      "value": "https://www.tiktok.com/@enfermeramicrobiota",
+      "label": "♪"
+    },
+    {
+      "id": "nuviota-2-72",
+      "type": "image",
+      "value": "/img/icono-whatsapp.png",
+      "label": "nuviota-2-72"
+    },
+    {
+      "id": "nuviota-2-73",
+      "type": "text",
+      "value": "×",
+      "label": "×"
+    },
+    {
+      "id": "nuviota-2-74",
+      "type": "text",
+      "value": "Agenda tu cita",
+      "label": "Agenda tu cita"
+    },
+    {
+      "id": "nuviota-2-75",
+      "type": "text",
+      "value": "Completa tus datos y te llevaremos a WhatsApp para atenderte.",
+      "label": "Completa tus datos y te llevaremos a WhatsApp para atenderte."
+    },
+    {
+      "id": "nuviota-2-76",
+      "type": "text",
+      "value": "Continuar por WhatsApp ↗",
+      "label": "Continuar por WhatsApp ↗"
+    }
+  ]
+}

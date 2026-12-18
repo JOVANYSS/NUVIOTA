@@ -1,0 +1,431 @@
+{
+  "path": "/servicios/",
+  "entries": [
+    {
+      "id": "nuviota-11-1",
+      "type": "text",
+      "value": "Servicios | NUVIOTA — Consulta, Microbiota 360°, Equilibrio Mineral y Programa Doble",
+      "label": "Servicios | NUVIOTA — Consulta, Microbiota 360°, Equilibrio Mineral y "
+    },
+    {
+      "id": "nuviota-11-2",
+      "type": "attribute",
+      "value": "Consulta nutricional con enfoque en microbiota, Programa Microbiota 360°, Equilibrio Mineral, Programa Doble y seguimiento post-programa. Qué incluye cada servicio, cómo empezar y comparativa.",
+      "label": "nuviota-11-2"
+    },
+    {
+      "id": "nuviota-11-3",
+      "type": "link",
+      "value": "#main",
+      "label": "Saltar al contenido"
+    },
+    {
+      "id": "nuviota-11-4",
+      "type": "image",
+      "value": "/img/logo-nuviota.png",
+      "label": "NUVIOTA"
+    },
+    {
+      "id": "nuviota-11-5",
+      "type": "link",
+      "value": "/",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-11-6",
+      "type": "link",
+      "value": "/#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-11-7",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Tienda"
+    },
+    {
+      "id": "nuviota-11-8",
+      "type": "link",
+      "value": "/#proceso",
+      "label": "Cómo trabajamos"
+    },
+    {
+      "id": "nuviota-11-9",
+      "type": "link",
+      "value": "/#sintomas",
+      "label": "Síntomas"
+    },
+    {
+      "id": "nuviota-11-10",
+      "type": "link",
+      "value": "/#equipo",
+      "label": "Equipo"
+    },
+    {
+      "id": "nuviota-11-11",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Sedes"
+    },
+    {
+      "id": "nuviota-11-12",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-11-13",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-11-14",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20NUVIOTA",
+      "label": "Agendar cita"
+    },
+    {
+      "id": "nuviota-11-15",
+      "type": "text",
+      "value": "Servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-11-16",
+      "type": "text",
+      "value": "Consulta Nutricional con Enfoque en Microbiota",
+      "label": "Consulta Nutricional con Enfoque en Microbiota"
+    },
+    {
+      "id": "nuviota-11-17",
+      "type": "text",
+      "value": "El punto de partida ideal para conocer el estado de tu salud intestinal y comenzar a transformarla. En esta consulta, nuestra nutrióloga con experiencia en microbiota realiza una evaluación clínica completa, identifica los patrones que están afectando tu bienestar y diseña un plan de acción personalizado — todo con base en evidencia científica actualizada.",
+      "label": "El punto de partida ideal para conocer el estado de tu salud intestina"
+    },
+    {
+      "id": "nuviota-11-18",
+      "type": "text",
+      "value": "Programa Microbiota 360°",
+      "label": "Programa Microbiota 360°"
+    },
+    {
+      "id": "nuviota-11-19",
+      "type": "text",
+      "value": "Nuestro programa insignia. Un proceso de transformación de salud de 7 meses que combina la prueba genética de microbiota intestinal más avanzada del mercado con un protocolo de tratamiento completamente personalizado y acompañamiento continuo. No es una dieta — es una reconfiguración de tu ecosistema intestinal desde su origen biológico.",
+      "label": "Nuestro programa insignia. Un proceso de transformación de salud de 7 "
+    },
+    {
+      "id": "nuviota-11-20",
+      "type": "text",
+      "value": "La prueba de microbiota intestinal es un análisis genético que identifica los miles de especies de bacterias, hongos y microorganismos que habitan en tu intestino. Mediante secuenciación genética avanzada, obtenemos un mapa completo de tu ecosistema intestinal: cuáles microorganismos tienes en exceso, cuáles te faltan y cómo ese desequilibrio (disbiosis) está afectando tu salud de forma sistémica.",
+      "label": "La prueba de microbiota intestinal es un análisis genético que identif"
+    },
+    {
+      "id": "nuviota-11-21",
+      "type": "text",
+      "value": "Programa Equilibrio Mineral",
+      "label": "Programa Equilibrio Mineral"
+    },
+    {
+      "id": "nuviota-11-22",
+      "type": "text",
+      "value": "¿Sabías que una deficiencia o exceso de minerales puede ser la causa raíz de síntomas que llevas años tolerando? El Programa Equilibrio Mineral utiliza la prueba genética de minerales en cabello —uno de los análisis más precisos disponibles— para obtener un mapa completo de tu estado mineral celular y diseñar un protocolo de corrección personalizado.",
+      "label": "¿Sabías que una deficiencia o exceso de minerales puede ser la causa r"
+    },
+    {
+      "id": "nuviota-11-23",
+      "type": "text",
+      "value": "A diferencia de los análisis de sangre convencionales, la prueba de minerales en cabello refleja el estado mineral de tus células durante los últimos 3 meses —no solo el momento del análisis. Detecta niveles de más de 35 minerales y metales, incluyendo:",
+      "label": "A diferencia de los análisis de sangre convencionales, la prueba de mi"
+    },
+    {
+      "id": "nuviota-11-24",
+      "type": "text",
+      "value": "Programa Doble: Microbiota + Minerales",
+      "label": "Programa Doble: Microbiota + Minerales"
+    },
+    {
+      "id": "nuviota-11-25",
+      "type": "text",
+      "value": "El diagnóstico más completo disponible en México. Para quienes quieren ir al fondo de su salud sin compromisos, el Programa Doble combina el análisis genético de microbiota intestinal y la prueba de minerales en cabello en un único protocolo de 7 meses — con el máximo ahorro y el acompañamiento más completo de NUVIOTA.",
+      "label": "El diagnóstico más completo disponible en México. Para quienes quieren"
+    },
+    {
+      "id": "nuviota-11-26",
+      "type": "text",
+      "value": "Seguimiento Post-Programa",
+      "label": "Seguimiento Post-Programa"
+    },
+    {
+      "id": "nuviota-11-27",
+      "type": "text",
+      "value": "Para quienes ya completaron su programa de 7 meses y quieren mantener los resultados a largo plazo. El Seguimiento Post-Programa es un esquema mensual de consulta que garantiza que los cambios logrados se consoliden y se adapten a las nuevas etapas de vida.",
+      "label": "Para quienes ya completaron su programa de 7 meses y quieren mantener "
+    },
+    {
+      "id": "nuviota-11-28",
+      "type": "text",
+      "value": "¿Cómo empezar?",
+      "label": "¿Cómo empezar?"
+    },
+    {
+      "id": "nuviota-11-29",
+      "type": "text",
+      "value": "Escríbenos por WhatsApp o Instagram nuviotamx. Cuéntanos qué está pasando con tu salud.",
+      "label": "Escríbenos por WhatsApp o Instagram nuviotamx. Cuéntanos qué está pasa"
+    },
+    {
+      "id": "nuviota-11-30",
+      "type": "text",
+      "value": "Te asignamos una consulta de orientación gratuita de 15 minutos con Araceli para resolver tus dudas y ver qué servicio se adapta mejor a tu caso.",
+      "label": "Te asignamos una consulta de orientación gratuita de 15 minutos con Ar"
+    },
+    {
+      "id": "nuviota-11-31",
+      "type": "text",
+      "value": "Eliges el programa que más se ajuste a ti. Te explicamos las opciones de pago y generamos tu factura.",
+      "label": "Eliges el programa que más se ajuste a ti. Te explicamos las opciones "
+    },
+    {
+      "id": "nuviota-11-32",
+      "type": "text",
+      "value": "Agendas tu primera consulta y comenzamos. Desde ese momento tienes acompañamiento continuo de nuestro equipo.",
+      "label": "Agendas tu primera consulta y comenzamos. Desde ese momento tienes aco"
+    },
+    {
+      "id": "nuviota-11-33",
+      "type": "link",
+      "value": "#formulario-cita",
+      "label": "Comenzar mi proceso"
+    },
+    {
+      "id": "nuviota-11-34",
+      "type": "text",
+      "value": "Cuidamos tu salud desde tu microbiota",
+      "label": "Cuidamos tu salud desde tu microbiota"
+    },
+    {
+      "id": "nuviota-11-35",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20NUVIOTA",
+      "label": "Agenda tu cita ↗"
+    },
+    {
+      "id": "nuviota-11-36",
+      "type": "image",
+      "value": "/img/logo-nuviota.png",
+      "label": "NUVIOTA"
+    },
+    {
+      "id": "nuviota-11-37",
+      "type": "text",
+      "value": "Nutrición y microbiota intestinal.",
+      "label": "Nutrición y microbiota intestinal."
+    },
+    {
+      "id": "nuviota-11-38",
+      "type": "text",
+      "value": "Empresa mexicana de salud integrativa con base científica.",
+      "label": "Empresa mexicana de salud integrativa con base científica."
+    },
+    {
+      "id": "nuviota-11-39",
+      "type": "link",
+      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20NUVIOTA",
+      "label": "Hablar con un asesor ↗"
+    },
+    {
+      "id": "nuviota-11-40",
+      "type": "text",
+      "value": "Navegación",
+      "label": "Navegación"
+    },
+    {
+      "id": "nuviota-11-41",
+      "type": "link",
+      "value": "/#top",
+      "label": "Inicio"
+    },
+    {
+      "id": "nuviota-11-42",
+      "type": "link",
+      "value": "/#servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-11-43",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Tienda"
+    },
+    {
+      "id": "nuviota-11-44",
+      "type": "link",
+      "value": "/#proceso",
+      "label": "Cómo trabajamos"
+    },
+    {
+      "id": "nuviota-11-45",
+      "type": "link",
+      "value": "/#sintomas",
+      "label": "Síntomas"
+    },
+    {
+      "id": "nuviota-11-46",
+      "type": "link",
+      "value": "/#equipo",
+      "label": "Equipo"
+    },
+    {
+      "id": "nuviota-11-47",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Sedes"
+    },
+    {
+      "id": "nuviota-11-48",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-11-49",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-11-50",
+      "type": "text",
+      "value": "Servicios",
+      "label": "Servicios"
+    },
+    {
+      "id": "nuviota-11-51",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Consulta nutricional con enfoque en microbiota"
+    },
+    {
+      "id": "nuviota-11-52",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Programa Microbiota 360°"
+    },
+    {
+      "id": "nuviota-11-53",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Programa Equilibrio Mineral"
+    },
+    {
+      "id": "nuviota-11-54",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Programa Doble: Microbiota + Minerales"
+    },
+    {
+      "id": "nuviota-11-55",
+      "type": "link",
+      "value": "/#tienda",
+      "label": "Seguimiento post-programa"
+    },
+    {
+      "id": "nuviota-11-56",
+      "type": "text",
+      "value": "Visítanos",
+      "label": "Visítanos"
+    },
+    {
+      "id": "nuviota-11-57",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Hipódromo Condesa Tlaxcala 177, consultorio 405"
+    },
+    {
+      "id": "nuviota-11-58",
+      "type": "link",
+      "value": "/#sedes",
+      "label": "Clavería, Azcapotzalco Av. Cuitláhuac 2936"
+    },
+    {
+      "id": "nuviota-11-59",
+      "type": "link",
+      "value": "tel:+525531318012",
+      "label": "55 3131 8012"
+    },
+    {
+      "id": "nuviota-11-60",
+      "type": "link",
+      "value": "https://wa.me/525531318012",
+      "label": "WhatsApp 55 3131 8012"
+    },
+    {
+      "id": "nuviota-11-61",
+      "type": "link",
+      "value": "/privacidad/",
+      "label": "Aviso de privacidad"
+    },
+    {
+      "id": "nuviota-11-62",
+      "type": "link",
+      "value": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "id": "nuviota-11-63",
+      "type": "link",
+      "value": "/salud-digestiva/",
+      "label": "Salud digestiva"
+    },
+    {
+      "id": "nuviota-11-64",
+      "type": "link",
+      "value": "https://www.facebook.com/NUVIOTACDMX",
+      "label": "f"
+    },
+    {
+      "id": "nuviota-11-65",
+      "type": "link",
+      "value": "https://www.instagram.com/nuviotamx/",
+      "label": "◎"
+    },
+    {
+      "id": "nuviota-11-66",
+      "type": "link",
+      "value": "https://www.tiktok.com/@enfermeramicrobiota",
+      "label": "♪"
+    },
+    {
+      "id": "nuviota-11-67",
+      "type": "image",
+      "value": "/img/icono-whatsapp.png",
+      "label": "nuviota-11-67"
+    },
+    {
+      "id": "nuviota-11-68",
+      "type": "text",
+      "value": "×",
+      "label": "×"
+    },
+    {
+      "id": "nuviota-11-69",
+      "type": "text",
+      "value": "Agenda tu cita",
+      "label": "Agenda tu cita"
+    },
+    {
+      "id": "nuviota-11-70",
+      "type": "text",
+      "value": "Completa tus datos y te llevaremos a WhatsApp para atenderte.",
+      "label": "Completa tus datos y te llevaremos a WhatsApp para atenderte."
+    },
+    {
+      "id": "nuviota-11-71",
+      "type": "text",
+      "value": "Continuar por WhatsApp ↗",
+      "label": "Continuar por WhatsApp ↗"
+    }
+  ]
+}
