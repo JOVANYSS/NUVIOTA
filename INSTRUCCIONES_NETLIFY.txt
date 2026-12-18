@@ -1,0 +1,27 @@
+# NUVIOTA — versión para Netlify con panel administrador
+
+## Despliegue
+1. Descomprime este ZIP. Los archivos y carpetas que aparecen al abrir el ZIP (por ejemplo `index.html`, `admin/`, `assets/` e `img/`) son la raíz del sitio. No los metas dentro de otra carpeta.
+2. Sube **todo el contenido de `sitework`** a un repositorio nuevo de GitHub (no subas la carpeta `sitework` como subcarpeta).
+3. En Netlify elige **Add new project → Import an existing project** y conecta ese repositorio.
+4. Configura Build command vacío y Publish directory `.`. Despliega.
+5. En el panel del sitio Netlify activa Identity. En Registration, selecciona **Invite only**.
+6. En Identity → Services, habilita **Git Gateway**. Nota: Netlify marca Git Gateway como deprecated para nuevas configuraciones; sigue disponible, pero recomienda valorar otra integración para proyectos nuevos.
+7. En Identity → Invite users, invita tu correo. Abre el correo de invitación y crea tu propia contraseña.
+8. Entra a `https://TU-SITIO.netlify.app/admin/`.
+
+## Acceso
+No hay usuario/contraseña universal `admin/admin`. El acceso se crea mediante la invitación de Netlify Identity para que no quede una contraseña pública conocida.
+
+## Qué puedes editar
+- Textos, títulos, párrafos y etiquetas que se muestran en las páginas.
+- Imágenes (sube a la biblioteca y pega la ruta pública en el campo Contenido / URL).
+- Destinos de enlaces y metadatos editables.
+- Las páginas existentes del sitio.
+
+Los cambios se guardan en Git y Netlify vuelve a desplegar el sitio. Para guardar, el repositorio conectado debe permitir a Git Gateway escribir en la rama `main`.
+
+## Importante
+- Este panel administra contenido visible; no cambia lógica de formularios, integraciones externas, código ni funciones de negocio.
+- No borres los identificadores internos de los elementos.
+- Antes de cambios grandes, conserva una copia del repositorio.

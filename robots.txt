@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin-blog/
+Sitemap: https://nuviota.mx/sitemap.xml
