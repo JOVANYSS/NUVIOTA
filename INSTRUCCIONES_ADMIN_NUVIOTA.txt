@@ -1,0 +1,36 @@
+# NUVIOTA — administrador propio para Netlify
+
+## Qué incluye
+- Panel de administración con marca NUVIOTA, sin Decap CMS ni pantalla de Identity.
+- Edición de textos, imágenes, enlaces y metadatos de las páginas incluidas en content/pages.
+- Carga de imágenes a img/uploads.
+- Guardado mediante GitHub API; Netlify publica automáticamente cada commit.
+
+## Importante: configurar secretos antes de iniciar sesión
+En Netlify → Project configuration → Environment variables agrega:
+- ADMIN_USER = el usuario que elijas (ejemplo: nuviota)
+- ADMIN_PASSWORD = una contraseña larga y única (mínimo 16 caracteres)
+- ADMIN_SESSION_SECRET = una cadena aleatoria larga, distinta de la contraseña
+- GITHUB_TOKEN = token fine-grained de GitHub con acceso al repositorio JOVANYSS/NUVIOTA y permiso Contents: Read and write
+- GITHUB_OWNER = JOVANYSS
+- GITHUB_REPO = NUVIOTA
+- GITHUB_BRANCH = main
+
+Después de guardar variables, vuelve a desplegar el sitio. No escribas estos secretos en archivos del repositorio ni los compartas por chat.
+
+## Subida a GitHub
+1. Descomprime el ZIP.
+2. Sube todo su contenido a la raíz del repositorio JOVANYSS/NUVIOTA, aceptando reemplazar archivos con el mismo nombre.
+3. Confirma los cambios.
+4. Netlify debe estar conectado a ese repositorio y desplegar la rama main.
+
+## Acceso
+https://TU-SITIO.netlify.app/admin/
+El usuario y contraseña serán los valores configurados en las variables ADMIN_USER y ADMIN_PASSWORD.
+
+## Seguridad y límites
+- El token de GitHub vive solamente como variable privada del servidor de Netlify; nunca se envía al navegador.
+- La sesión administrativa dura 8 horas.
+- Este panel edita los JSON de contenido y sube imágenes. No altera el HTML/CSS, la lógica de tienda, pagos, formularios ni código general.
+- El panel usa una lista permitida de archivos de contenido.
+- No existe una contraseña predeterminada admin/admin.
