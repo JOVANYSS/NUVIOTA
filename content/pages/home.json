@@ -3,13 +3,13 @@
   "entries": [
     {
       "id": "nuviota-1-1",
-      "type": "text",
+      "type": "image",
       "value": "NUVIOTA | Nutrición y Microbiota Intestinal en CDMX: Gastritis, Colitis, Colon Irritable y Gases",
       "label": "NUVIOTA | Nutrición y Microbiota Intestinal en CDMX: Gastritis, Coliti"
     },
     {
       "id": "nuviota-1-2",
-      "type": "attribute",
+      "type": "text",
       "value": "Consulta de nutrición con enfoque en microbiota intestinal en CDMX (Condesa y Clavería) o por videollamada. Orientación para inflamación, gases, gastritis, colitis, colon irritable, reflujo, diarrea y estreñimiento. Agenda tu valoración.",
       "label": "nuviota-1-2"
     },
