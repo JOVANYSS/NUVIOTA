@@ -94,8 +94,8 @@
     {
       "id": "nuviota-1-17",
       "type": "link",
-      "value": "https://wa.me/525531318012?text=Hola%2C%20quiero%20agendar%20una%20cita%20en%20NUVIOTA",
-      "label": "Agendar cita"
+      "value": "/catalogo-nuviota.pdf",
+      "label": "Catálogo"
     },
     {
       "id": "nuviota-1-18",
@@ -160,8 +160,8 @@
     {
       "id": "nuviota-1-28",
       "type": "link",
-      "value": "#tienda",
-      "label": "TIENDA Servicios y pruebas Consultas, programas, pruebas y seguimiento"
+      "value": "/catalogo-nuviota.pdf",
+      "label": "Catálogo"
     },
     {
       "id": "nuviota-1-29",
