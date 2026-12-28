@@ -98,3 +98,11 @@
 .root-card .card-detail{align-self:flex-start;margin:6px 0 10px}
 .svc-card[hidden],.svc-all[hidden]{display:none!important}
 .svc-all{display:inline-block;margin:0 0 18px;font-weight:700;color:#15435A;scroll-margin-top:110px}
+
+/* Detalle de servicios: letra más legible y botón de regreso */
+.svc-all{background:#15435A;color:#fff;border-radius:99px;padding:12px 22px;text-decoration:none;cursor:pointer}
+.svc .svc-card{font-size:18px;line-height:1.75;color:#1d2f38}
+.svc .svc-card p,.svc .svc-card li,.svc .svc-card .chk span{font-size:18px;line-height:1.75;color:#1d2f38}
+.svc .svc-card h3{font-size:clamp(30px,4vw,42px);line-height:1.15}
+.svc .svc-card h4{font-size:20px;line-height:1.4;margin:26px 0 10px}
+.svc .svc-card .kicker{font-size:14px}
