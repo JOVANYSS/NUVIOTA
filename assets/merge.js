@@ -21,6 +21,6 @@ if(mt){let au=null,on=false;mt.addEventListener('click',()=>{if(!au){au=new Audi
 
 // Servicios: muestra solo el programa elegido (/servicios/#microbiota-360)
 (()=>{const cards=[...document.querySelectorAll('.svc-card[id]')];if(!cards.length)return;
-const all=document.createElement('a');all.className='svc-all';all.href='#';all.textContent='← Ver todos los servicios';cards[0].before(all);
+const all=document.createElement('a');all.className='svc-all';all.href='/#servicios';all.textContent='← Regresar a los programas';cards[0].before(all);
 const show=()=>{const pick=cards.find(c=>c.id===location.hash.slice(1));cards.forEach(c=>c.hidden=!!pick&&c!==pick);all.hidden=!pick;if(pick)requestAnimationFrame(()=>(all).scrollIntoView())};
-all.addEventListener('click',e=>{e.preventDefault();history.pushState(null,'',location.pathname);show();window.scrollTo(0,0)});addEventListener('popstate',show);addEventListener('hashchange',show);addEventListener('load',show);show()})();
+addEventListener('popstate',show);addEventListener('hashchange',show);addEventListener('load',show);show()})();
